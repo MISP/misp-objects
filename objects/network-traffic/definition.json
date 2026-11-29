@@ -56,13 +56,13 @@
       "ui-priority": 0
     },
     "src_hostname": {
-      "description": "Destination hostname of the network traffic",
+      "description": "Source hostname of the network traffic",
       "misp-attribute": "hostname",
       "ui-priority": 1
     },
     "src_ip": {
       "description": "Source IP address of the network traffic",
-      "misp-attribute": "ip-dst",
+      "misp-attribute": "ip-src",
       "ui-priority": 1
     },
     "src_mac": {
@@ -104,5 +104,5 @@
     "src_port"
   ],
   "uuid": "16290b18-9af5-4a43-b195-75fe1eef0c35",
-  "version": 1
+  "version": 2
 }
