@@ -19,9 +19,6 @@
       "ui-priority": 1
     },
     "fileName": {
-      "categories": [
-        "Other"
-      ],
       "description": "Original filename",
       "misp-attribute": "filename",
       "ui-priority": 9
@@ -59,5 +56,5 @@
   "name": "cytomic-orion-file",
   "required": [],
   "uuid": "0ad86572-ba38-4baf-9fed-1926e9ecc916",
-  "version": 7
+  "version": 8
 }

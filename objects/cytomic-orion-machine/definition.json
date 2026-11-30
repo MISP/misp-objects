@@ -20,7 +20,7 @@
     },
     "clientName": {
       "categories": [
-        "Other"
+        "Targeting data"
       ],
       "description": "Client name",
       "misp-attribute": "target-org",
@@ -74,7 +74,7 @@
     },
     "machineName": {
       "categories": [
-        "Other"
+        "Targeting data"
       ],
       "description": "Machine name",
       "misp-attribute": "target-machine",
@@ -97,5 +97,5 @@
     "machineName"
   ],
   "uuid": "e0e46343-43fd-4ce7-b447-51381402c774",
-  "version": 4
+  "version": 5
 }
