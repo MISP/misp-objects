@@ -111,8 +111,7 @@
     },
     "ip-range-score": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Other"
       ],
       "description": "destination IP address",
       "disable_correlation": true,
@@ -179,5 +178,5 @@
     "ip"
   ],
   "uuid": "0f0a6def-a351-4d3b-9868-d732f6f4666f",
-  "version": 4
+  "version": 5
 }

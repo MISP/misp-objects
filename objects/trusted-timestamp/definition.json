@@ -25,9 +25,6 @@
       "ui-priority": 1
     },
     "hash-sha512": {
-      "categories": [
-        "External analysis"
-      ],
       "description": "The signed hash (sha512)",
       "misp-attribute": "sha512",
       "to_ids": false,
@@ -35,7 +32,7 @@
     },
     "timestamp": {
       "categories": [
-        "External analysis"
+        "Other"
       ],
       "description": "The timestamp of the request",
       "misp-attribute": "datetime",
@@ -70,5 +67,5 @@
     "trusted-timestamp-response"
   ],
   "uuid": "cb84ff28-a488-432e-8ba4-f0d54cc91172",
-  "version": 1
+  "version": 2
 }

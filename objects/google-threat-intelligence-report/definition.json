@@ -47,7 +47,7 @@
     },
     "threat-score": {
       "categories": [
-        "External analysis"
+        "Other"
       ],
       "description": "GTI Threat Score",
       "disable_correlation": true,
@@ -71,5 +71,5 @@
     "permalink"
   ],
   "uuid": "e288e533-2736-438a-8136-26cac06be1e7",
-  "version": 1
+  "version": 2
 }
