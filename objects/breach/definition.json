@@ -73,6 +73,12 @@
       "misp-attribute": "counter",
       "ui-priority": 1
     },
+    "record-count": {
+      "description": "Number of records in the exposed dataset as reported by the source. Records do not necessarily correspond to accounts.",
+      "disable_correlation": true,
+      "misp-attribute": "counter",
+      "ui-priority": 1
+    },
     "sensitive": {
       "description": "Whether the service treats the breach as sensitive, meaning membership is not publicly searchable",
       "misp-attribute": "boolean",
@@ -83,13 +89,14 @@
       "ui-priority": 0
     },
     "source": {
-      "description": "The breach notification service the record came from",
+      "description": "The breach notification or monitoring service the record came from.",
       "misp-attribute": "text",
       "sane_default": [
         "Have I Been Pwned",
         "XposedOrNot",
         "LeakCheck",
-        "DeHashed"
+        "DeHashed",
+        "RansomLook"
       ],
       "ui-priority": 1
     },
@@ -108,12 +115,12 @@
       "ui-priority": 0
     }
   },
-  "description": "A data breach in which accounts or personal data were exposed, as published by a breach notification service. Describes the breach itself, so that an address or account found in one links to the breach rather than restating it; `credential` holds what was exposed and `ail-leak` holds a leak as an analysis framework saw it.",
+  "description": "A data breach in which accounts or personal data were exposed, as documented by a breach notification or monitoring service. Describes the breach itself, so that an address or account found in one links to the breach rather than restating it; `credential` holds what was exposed and `ail-leak` holds a leak as an analysis framework saw it.",
   "meta-category": "misc",
   "name": "breach",
   "required": [
     "name"
   ],
   "uuid": "9a73cc75-6e1a-41dc-8a71-6f24e4db1f2d",
-  "version": 1
+  "version": 2
 }
