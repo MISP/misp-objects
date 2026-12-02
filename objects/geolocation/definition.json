@@ -25,7 +25,7 @@
     "country": {
       "description": "Country.",
       "misp-attribute": "text",
-      "ui-priority": 1
+      "ui-priority": 92
     },
     "countrycode": {
       "description": "Country code in ISO 3166-1 alpha-2",
@@ -107,5 +107,5 @@
     "epsg"
   ],
   "uuid": "cd6f2238-ba55-4888-82c4-104e6e1acf21",
-  "version": 8
+  "version": 9
 }
