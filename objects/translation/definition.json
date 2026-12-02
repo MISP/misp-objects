@@ -1,7 +1,7 @@
 {
   "attributes": {
     "original-language": {
-      "description": "Language of the original text",
+      "description": "Language of the original text, as a language name or code",
       "misp-attribute": "text",
       "sane_default": [
         "Mandarin (language family)",
@@ -108,7 +108,7 @@
       "ui-priority": 1
     },
     "translation-language": {
-      "description": "Language of translation",
+      "description": "Language of the translation, as a language name or code",
       "misp-attribute": "text",
       "sane_default": [
         "Mandarin (language family)",
@@ -214,6 +214,7 @@
         "Reverso",
         "Dict.cc",
         "Linguee",
+        "LibreTranslate",
         "unknown"
       ],
       "ui-priority": 1
@@ -239,5 +240,5 @@
     "translation-type"
   ],
   "uuid": "a43b54fa-dac9-11e9-9b0d-97296aceae1a",
-  "version": 1
+  "version": 2
 }
