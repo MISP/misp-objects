@@ -198,6 +198,7 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/osquery-result](https://github.com/MISP/misp-objects/blob/main/objects/osquery-result/definition.json) - An osquery snapshot or differential result with host, query/pack, execution and source-indicator provenance. Empty results and removed rows retain their distinct meanings and do not imply a malicious verdict.
 - [objects/url](https://github.com/MISP/misp-objects/blob/main/objects/url/definition.json) - dom-hash object to describe similar structure of HTML pages.
 - [objects/domain-crawled](https://github.com/MISP/misp-objects/blob/main/objects/domain-crawled/definition.json) - A domain crawled over time.
+- [objects/domain-infostealer-exposure](https://github.com/MISP/misp-objects/blob/main/objects/domain-infostealer-exposure/definition.json) - Aggregate infostealer exposure counts and dates for an organization domain.
 - [objects/domain-ip](https://github.com/MISP/misp-objects/blob/main/objects/domain-ip/definition.json) - A domain/hostname and IP address seen as a tuple in a specific time frame.
 - [objects/edr-report](https://github.com/MISP/misp-objects/blob/main/objects/edr-report/definition.json) - An Object Template to encode an EDR detection report.
 - [objects/elf](https://github.com/MISP/misp-objects/blob/main/objects/elf/definition.json) - Object describing a Executable and Linkable Format.
