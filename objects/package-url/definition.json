@@ -1,0 +1,62 @@
+{
+  "attributes": {
+    "name": {
+      "description": "Name of the package within its namespace.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "namespace": {
+      "description": "Namespace of the package within the ecosystem.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "package-type": {
+      "description": "Package ecosystem or type, for example npm, pypi or maven.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "purl": {
+      "description": "Full Package URL, including its version, qualifiers and subpath when present.",
+      "disable_correlation": false,
+      "misp-attribute": "purl",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "qualifier": {
+      "description": "One qualifier as a key=value pair from the Package URL.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "subpath": {
+      "description": "Path to a directory or file within the package.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "version": {
+      "description": "Version from the Package URL, when specified.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    }
+  },
+  "description": "A software package identifier in Package URL (PURL) form with optional parsed components.",
+  "meta-category": "misc",
+  "name": "package-url",
+  "required": [
+    "purl"
+  ],
+  "uuid": "61307ad2-7efb-463a-9a92-6daecba4b9bb",
+  "version": 1
+}
