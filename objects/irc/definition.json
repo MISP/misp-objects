@@ -8,8 +8,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port to reach the IRC server",
       "disable_correlation": true,
@@ -72,5 +71,5 @@
     "nickname"
   ],
   "uuid": "4bbbc004-c344-4b20-8672-b41102177fc7",
-  "version": 2
+  "version": 3
 }

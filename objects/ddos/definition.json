@@ -29,8 +29,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port of the attack",
       "misp-attribute": "port",
@@ -82,8 +81,7 @@
     },
     "src-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Port originating the attack",
       "misp-attribute": "port",
@@ -160,5 +158,5 @@
     "type"
   ],
   "uuid": "e2f124d6-f57c-4f93-99e6-8450545fa05d",
-  "version": 10
+  "version": 11
 }

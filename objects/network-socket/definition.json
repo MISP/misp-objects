@@ -120,8 +120,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port of the network socket connection.",
       "misp-attribute": "port",
@@ -226,8 +225,7 @@
     },
     "src-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Source (local) port of the network socket connection.",
       "misp-attribute": "port",
@@ -254,5 +252,5 @@
     "dst-port"
   ],
   "uuid": "48bbfd72-ef8e-4649-b14d-41b4b5a0eba2",
-  "version": 4
+  "version": 5
 }

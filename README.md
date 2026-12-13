@@ -33,6 +33,11 @@ Feel free to propose your own MISP objects template to be included in MISP. The 
       "misp-attribute": "datetime",
       "ui-priority": 0
     },
+    "hostname": {
+      "description": "Hostname related to the IP",
+      "misp-attribute": "hostname",
+      "ui-priority": 1
+    },
     "ip": {
       "categories": [
         "Network activity",
@@ -51,8 +56,7 @@ Feel free to propose your own MISP objects template to be included in MISP. The 
     },
     "port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Associated TCP port with the domain",
       "misp-attribute": "port",
@@ -69,18 +73,20 @@ Feel free to propose your own MISP objects template to be included in MISP. The 
       "description": "A description of the tuple",
       "disable_correlation": true,
       "misp-attribute": "text",
+      "recommended": false,
       "ui-priority": 1
     }
   },
-  "description": "A domain and IP address seen as a tuple in a specific time frame.",
+  "description": "A domain/hostname and IP address seen as a tuple in a specific time frame.",
   "meta-category": "network",
   "name": "domain-ip",
-  "required": [
+  "requiredOneOf": [
     "ip",
-    "domain"
+    "domain",
+    "hostname"
   ],
   "uuid": "43b3b146-77eb-4931-b4cc-b66c60f28734",
-  "version": 8
+  "version": 12
 }
 ~~~~
 
