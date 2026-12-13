@@ -195,6 +195,13 @@ class RelationshipValidationTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertNotIn("opposite", relationships[name])
 
+    def test_publication_roles_are_directed(self):
+        relationships = {item["name"]: item for item in CATALOGUE["values"]}
+        for name in ("illustrated-by", "lists-declaration", "has-index-entry"):
+            with self.subTest(name=name):
+                self.assertIn("misp", relationships[name]["format"])
+                self.assertNotIn("opposite", relationships[name])
+
     def test_infrastructure_endpoint_pairs(self):
         relationships = {item["name"]: item for item in CATALOGUE["values"]}
         for name, opposite in [
