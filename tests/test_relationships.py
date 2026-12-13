@@ -195,6 +195,38 @@ class RelationshipValidationTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertNotIn("opposite", relationships[name])
 
+    def test_infrastructure_endpoint_pairs(self):
+        relationships = {item["name"]: item for item in CATALOGUE["values"]}
+        for name, opposite in [
+            ("terminates", "terminated-by"),
+            ("includes-site", "part-of-profile"),
+            ("powers-facility", "powered-via"),
+            ("serves-facility", "connected-via"),
+            ("supplies", "supplied-by"),
+            ("supplies-raw-water-to", "treats-water-from"),
+            ("supplies-treated-water-to", "receives-treated-water-from"),
+            ("uses-type", "used-on"),
+            ("covers", "within-control-area"),
+            ("visible-at", "sees-in-snapshot"),
+            ("monitors", "monitored-by"),
+        ]:
+            with self.subTest(name=name):
+                self.assertEqual(relationships[name]["opposite"], opposite)
+                self.assertEqual(relationships[opposite]["opposite"], name)
+
+    def test_exercise_roles_preserve_existing_endpoint_meanings(self):
+        relationships = {item["name"]: item for item in CATALOGUE["values"]}
+        self.assertEqual(relationships["observed-by"]["opposite"], "observed")
+        self.assertIn("target event", relationships["observed-by"]["description"])
+        for name, other in [
+            ("served-by", "serves"),
+            ("delivers-to", "delivered-by"),
+            ("receives-via", "supplies"),
+            ("coordinates-with", "coordinates-with"),
+        ]:
+            with self.subTest(name=name):
+                self.assertNotEqual(relationships[name].get("opposite"), other)
+
     def test_legacy_spellings_and_xfn_labels_are_retained(self):
         names = {relationship["name"] for relationship in CATALOGUE["values"]}
         self.assertTrue({
