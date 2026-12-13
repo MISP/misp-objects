@@ -2976,7 +2976,28 @@
         "misp"
       ],
       "name": "exercise-coordination-with"
+    },
+    {
+      "description": "The source document or record uses the target image, diagram or symbol as an illustration.",
+      "format": [
+        "misp"
+      ],
+      "name": "illustrated-by"
+    },
+    {
+      "description": "The source publication or register lists the target declaration record. The listing does not establish that the source verified the declaration.",
+      "format": [
+        "misp"
+      ],
+      "name": "lists-declaration"
+    },
+    {
+      "description": "The source publication has an index entry for the target subject. The target need not be a contributor to the publication.",
+      "format": [
+        "misp"
+      ],
+      "name": "has-index-entry"
     }
   ],
-  "version": 57
+  "version": 58
 }

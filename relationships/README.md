@@ -98,6 +98,22 @@ Check the endpoints before mapping a Galaxy link with a familiar name.
   that link with `supplies` would lose the distinction between the route and
   the supplier.
 
+## Publication relationships
+
+Version 58 adds three directed relationships used in the
+[Nacre Almanac](https://github.com/MISP/Synthetic-Exercise-World-Format/tree/f5649d699c852b215acd83e4ef3975347c3ea7b4/extensions/nuclear-arsenals).
+Each describes the role of the target in a publication.
+
+| Source → relationship → target | Interpretation |
+| --- | --- |
+| `record → illustrated-by → flag` | The flag illustrates the record. Use `represents` for the separate link from the flag to its country. |
+| `register → lists-declaration → declaration record` | The register lists a declaration record, even when the figure is missing. Listing alone says nothing about verification. |
+| `edition → has-index-entry → subject` | The edition indexes the subject. The target is the subject itself, such as a service or place. |
+
+Use `references` for a general citation. Use `publishes` when the source
+acts as the publisher. A single edition can index many subjects without
+listing declarations for them. None of these three roles implies a reverse link.
+
 ## Validation
 
 From the repository root, run:
