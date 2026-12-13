@@ -67,6 +67,37 @@ labels and the padded legacy identifier require an explicit export mapping.
 Similarly, a `foaf` tag does not establish a native FOAF predicate; consult the
 [FOAF vocabulary](https://xmlns.com/foaf/spec/) before choosing a mapping.
 
+## Infrastructure and exercise relationships
+
+Version 57 adds 71 names used by the
+[Synthetic Exercise World clusters](https://github.com/MISP/Synthetic-Exercise-World-Format/tree/55a495f7b1013a1c22d86f070b6825ec27f234c9/relationships).
+These names let producers describe infrastructure, services and exercises in
+object references. The catalogue does not convert Galaxy links automatically.
+
+| Source → relationship → target | Interpretation |
+| --- | --- |
+| `operator → operates-in → country` | Service area. Use `located-in` for geographic containment and `operates-from` for a base of operations. |
+| `route → terminated-by → terminal` | A physical endpoint. The terminal `terminates` the route even when the route is out of service. |
+| `supply route → delivers-to → depot` | The depot receives the shipment. In `carrier → delivers → package`, the target is the item delivered. |
+| `facility → powered-via → feed` | A supply path. Follow `feed → draws-from → distribution area` for its upstream source. |
+| `service → uses-satellite → satellite` | Service infrastructure. A satellite listed in a snapshot with `includes-satellite` may be outside a particular site's view. |
+| `scenario → exercise-coordination-with → organisation` | A contact for the scenario. It does not assert that the organisation took part in a real event. |
+
+Check the endpoints before mapping a Galaxy link with a familiar name.
+
+- **Observation.** The [seismic extension](https://github.com/MISP/Synthetic-Exercise-World-Format/tree/55a495f7b1013a1c22d86f070b6825ec27f234c9/extensions/seismic)
+  uses `observed-by` with a station as the target. For object references use
+  `fault → monitored-by → station` or `station → monitors → fault`.
+  The existing `observed-by` requires an event as its target and retains
+  `observed` as its opposite.
+- **Service.** Use `airport → served-by → tower` when the airport receives
+  the service. In the existing object relationship `serves`, the target
+  describes the service itself. These roles have no declared inverse.
+- **Supply.** `supplies` and `supplied-by` reverse the supplier and recipient.
+  In `site → receives-via → route`, the target is the route. Reversing
+  that link with `supplies` would lose the distinction between the route and
+  the supplier.
+
 ## Validation
 
 From the repository root, run:

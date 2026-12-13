@@ -2457,7 +2457,526 @@
         "misp"
       ],
       "name": "ambivalent-of"
+    },
+    {
+      "description": "The source entity is located within the geographic area described by the target object.",
+      "format": [
+        "misp"
+      ],
+      "name": "located-in"
+    },
+    {
+      "description": "The source feature or event is near the target country. Proximity alone does not establish jurisdiction.",
+      "format": [
+        "misp"
+      ],
+      "name": "near-country"
+    },
+    {
+      "description": "The source organisation conducts activities or provides services in the target area.",
+      "format": [
+        "misp"
+      ],
+      "name": "operates-in"
+    },
+    {
+      "description": "The source facility, unit or instrument is based at the target site.",
+      "format": [
+        "misp"
+      ],
+      "name": "hosted-at"
+    },
+    {
+      "description": "The source profile describes the target country in a particular domain, such as energy supply.",
+      "format": [
+        "misp"
+      ],
+      "name": "profiles-country"
+    },
+    {
+      "description": "The source profile includes the target site in its scope.",
+      "format": [
+        "misp"
+      ],
+      "name": "includes-site",
+      "opposite": "part-of-profile"
+    },
+    {
+      "description": "The source site falls within the scope of the target profile.",
+      "format": [
+        "misp"
+      ],
+      "name": "part-of-profile",
+      "opposite": "includes-site"
+    },
+    {
+      "description": "The source object models a particular role of the entity identified by the target object.",
+      "format": [
+        "misp"
+      ],
+      "name": "models-role-of"
+    },
+    {
+      "description": "The source group or category appears in illustrative examples for the target context, such as a country. This makes no claim about prevalence or membership.",
+      "format": [
+        "misp"
+      ],
+      "name": "represented-in-examples-for"
+    },
+    {
+      "description": "The source object is an endpoint of the target link or route.",
+      "format": [
+        "misp"
+      ],
+      "name": "terminates",
+      "opposite": "terminated-by"
+    },
+    {
+      "description": "The source link or route has the target object as an endpoint.",
+      "format": [
+        "misp"
+      ],
+      "name": "terminated-by",
+      "opposite": "terminates"
+    },
+    {
+      "description": "The source route or transfer starts at the target site or network node.",
+      "format": [
+        "misp"
+      ],
+      "name": "originates-at"
+    },
+    {
+      "description": "The source route or delivery arrangement carries goods or resources to the target recipient or destination.",
+      "format": [
+        "misp"
+      ],
+      "name": "delivers-to"
+    },
+    {
+      "description": "The source delivery arrangement dispatches goods from the target facility.",
+      "format": [
+        "misp"
+      ],
+      "name": "dispatches-from"
+    },
+    {
+      "description": "The source facility uses the target logistics hub to stage supplies for onward transport.",
+      "format": [
+        "misp"
+      ],
+      "name": "stages-supplies-via"
+    },
+    {
+      "description": "The source operation or arrangement uses the target transport route to move people or goods.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-transport-route"
+    },
+    {
+      "description": "The source site sends goods or resources along the target route.",
+      "format": [
+        "misp"
+      ],
+      "name": "sends-via"
+    },
+    {
+      "description": "The source site receives goods or resources along the target route.",
+      "format": [
+        "misp"
+      ],
+      "name": "receives-via"
+    },
+    {
+      "description": "The source area exports resources through the target transfer route.",
+      "format": [
+        "misp"
+      ],
+      "name": "exports-via"
+    },
+    {
+      "description": "The source area imports resources through the target transfer route.",
+      "format": [
+        "misp"
+      ],
+      "name": "imports-via"
+    },
+    {
+      "description": "The source object supplies a resource, such as power or water, to the target object.",
+      "format": [
+        "misp"
+      ],
+      "name": "supplies",
+      "opposite": "supplied-by"
+    },
+    {
+      "description": "The target object supplies a resource, such as power or water, to the source object.",
+      "format": [
+        "misp"
+      ],
+      "name": "supplied-by",
+      "opposite": "supplies"
+    },
+    {
+      "description": "The source node receives a flow from the target upstream node, such as a distribution area receiving electricity from a grid hub.",
+      "format": [
+        "misp"
+      ],
+      "name": "receives-from"
+    },
+    {
+      "description": "The source facility supplies a resource to the target distribution channel, such as a pipeline.",
+      "format": [
+        "misp"
+      ],
+      "name": "feeds"
+    },
+    {
+      "description": "The source feed draws its resource from the target upstream supply or distribution network.",
+      "format": [
+        "misp"
+      ],
+      "name": "draws-from"
+    },
+    {
+      "description": "The source facility draws electricity from the target power source or distribution network.",
+      "format": [
+        "misp"
+      ],
+      "name": "draws-power-from"
+    },
+    {
+      "description": "The source facility has the target electrical feed as a power supply path, including a standby path.",
+      "format": [
+        "misp"
+      ],
+      "name": "powered-via",
+      "opposite": "powers-facility"
+    },
+    {
+      "description": "The source electrical feed provides a power supply path to the target facility, including a standby path.",
+      "format": [
+        "misp"
+      ],
+      "name": "powers-facility",
+      "opposite": "powered-via"
+    },
+    {
+      "description": "The source supplier or supply route provides fuel to the target consumer.",
+      "format": [
+        "misp"
+      ],
+      "name": "supplies-fuel-to"
+    },
+    {
+      "description": "The source facility receives fuel through the target supply route.",
+      "format": [
+        "misp"
+      ],
+      "name": "receives-fuel-via"
+    },
+    {
+      "description": "The source consumer receives water from the target supplier or distribution district.",
+      "format": [
+        "misp"
+      ],
+      "name": "receives-water-from"
+    },
+    {
+      "description": "The source supplies untreated water to the target treatment facility.",
+      "format": [
+        "misp"
+      ],
+      "name": "supplies-raw-water-to",
+      "opposite": "treats-water-from"
+    },
+    {
+      "description": "The source facility treats raw water supplied by the target water source.",
+      "format": [
+        "misp"
+      ],
+      "name": "treats-water-from",
+      "opposite": "supplies-raw-water-to"
+    },
+    {
+      "description": "The source facility supplies treated water to the target recipient or distribution district.",
+      "format": [
+        "misp"
+      ],
+      "name": "supplies-treated-water-to",
+      "opposite": "receives-treated-water-from"
+    },
+    {
+      "description": "The source recipient or distribution district receives treated water from the target facility.",
+      "format": [
+        "misp"
+      ],
+      "name": "receives-treated-water-from",
+      "opposite": "supplies-treated-water-to"
+    },
+    {
+      "description": "The source facility connects to a network through the target circuit.",
+      "format": [
+        "misp"
+      ],
+      "name": "connected-via",
+      "opposite": "serves-facility"
+    },
+    {
+      "description": "The source circuit provides network connectivity to the target facility.",
+      "format": [
+        "misp"
+      ],
+      "name": "serves-facility",
+      "opposite": "connected-via"
+    },
+    {
+      "description": "The source service or circuit is provided by the target organisation.",
+      "format": [
+        "misp"
+      ],
+      "name": "provided-by"
+    },
+    {
+      "description": "The source entity uses telecommunications services from the target provider.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-telecom-provider"
+    },
+    {
+      "description": "The source site or network hands traffic over to the target network or operator.",
+      "format": [
+        "misp"
+      ],
+      "name": "hands-off-to"
+    },
+    {
+      "description": "The source facility exchanges traffic with the target operator at a local network handoff.",
+      "format": [
+        "misp"
+      ],
+      "name": "local-handoff-to"
+    },
+    {
+      "description": "The source circuit follows the target fibre route for part or all of its path.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-fiber-route"
+    },
+    {
+      "description": "The source service or resource can substitute for the target if it becomes unavailable, subject to applicable constraints.",
+      "format": [
+        "misp"
+      ],
+      "name": "provides-fallback-for"
+    },
+    {
+      "description": "The source service uses the target communications link.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-link"
+    },
+    {
+      "description": "The source service uses the target physical site for its operation.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-site"
+    },
+    {
+      "description": "The source service uses the target satellite for functions such as communications or navigation.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-satellite"
+    },
+    {
+      "description": "The target site lies within the coverage footprint of the source transmitter or satellite.",
+      "format": [
+        "misp"
+      ],
+      "name": "covers-site"
+    },
+    {
+      "description": "The source entity coordinates activities with the target partner.",
+      "format": [
+        "misp"
+      ],
+      "name": "coordinates-with"
+    },
+    {
+      "description": "The source organisation maintains a liaison presence at the target site.",
+      "format": [
+        "misp"
+      ],
+      "name": "has-liaison-at"
+    },
+    {
+      "description": "The source entity maintains contact with the target partner or service to exchange information.",
+      "format": [
+        "misp"
+      ],
+      "name": "liaises-with"
+    },
+    {
+      "description": "The source entity sends reports or observations to the target recipient.",
+      "format": [
+        "misp"
+      ],
+      "name": "reports-to"
+    },
+    {
+      "description": "The source recipient or facility receives a service from the target provider.",
+      "format": [
+        "misp"
+      ],
+      "name": "served-by"
+    },
+    {
+      "description": "The source airport or airfield can accommodate the target aircraft type.",
+      "format": [
+        "misp"
+      ],
+      "name": "accepts-aircraft"
+    },
+    {
+      "description": "The source control unit has the target site within its area of responsibility.",
+      "format": [
+        "misp"
+      ],
+      "name": "covers",
+      "opposite": "within-control-area"
+    },
+    {
+      "description": "The source site is within the area of responsibility of the target control unit.",
+      "format": [
+        "misp"
+      ],
+      "name": "within-control-area",
+      "opposite": "covers"
+    },
+    {
+      "description": "The source route or operation uses equipment of the type specified by the target object.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-type",
+      "opposite": "used-on"
+    },
+    {
+      "description": "The source equipment type is used on the target route or operation.",
+      "format": [
+        "misp"
+      ],
+      "name": "used-on",
+      "opposite": "uses-type"
+    },
+    {
+      "description": "The source station, instrument or organisation monitors the target feature, entity or service over time.",
+      "format": [
+        "misp"
+      ],
+      "name": "monitors",
+      "opposite": "monitored-by"
+    },
+    {
+      "description": "The source feature, entity or service is monitored over time by the target station, instrument or organisation.",
+      "format": [
+        "misp"
+      ],
+      "name": "monitored-by",
+      "opposite": "monitors"
+    },
+    {
+      "description": "The source event or condition was observed at the target site.",
+      "format": [
+        "misp"
+      ],
+      "name": "observed-at"
+    },
+    {
+      "description": "The source assessment or exercise uses observations from the target as a reference for comparison.",
+      "format": [
+        "misp"
+      ],
+      "name": "compares-with"
+    },
+    {
+      "description": "The source assessment or exercise uses the target snapshot as a record of conditions at a particular time.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-snapshot"
+    },
+    {
+      "description": "The source model or snapshot describes the state or behaviour of the target service.",
+      "format": [
+        "misp"
+      ],
+      "name": "models-service"
+    },
+    {
+      "description": "The source model or snapshot includes the target satellite in its scope.",
+      "format": [
+        "misp"
+      ],
+      "name": "includes-satellite"
+    },
+    {
+      "description": "The source survey or snapshot includes a sample of conditions at the target site.",
+      "format": [
+        "misp"
+      ],
+      "name": "samples-site"
+    },
+    {
+      "description": "In the specified coverage snapshot, the source satellite is visible from the target site.",
+      "format": [
+        "misp"
+      ],
+      "name": "visible-at",
+      "opposite": "sees-in-snapshot"
+    },
+    {
+      "description": "In the specified coverage snapshot, the source site has visibility of the target satellite.",
+      "format": [
+        "misp"
+      ],
+      "name": "sees-in-snapshot",
+      "opposite": "visible-at"
+    },
+    {
+      "description": "The source scenario places the origin of a simulated event on the target feature, such as an earthquake on a fault.",
+      "format": [
+        "misp"
+      ],
+      "name": "models-source-on"
+    },
+    {
+      "description": "The source event has a seismic observation recorded at the target monitoring site.",
+      "format": [
+        "misp"
+      ],
+      "name": "seismic-observation-at"
+    },
+    {
+      "description": "The source event has a water level observation recorded at the target monitoring site.",
+      "format": [
+        "misp"
+      ],
+      "name": "water-level-observation-at"
+    },
+    {
+      "description": "The source exercise scenario identifies the target participant as a coordination contact for that scenario.",
+      "format": [
+        "misp"
+      ],
+      "name": "exercise-coordination-with"
     }
   ],
-  "version": 56
+  "version": 57
 }
