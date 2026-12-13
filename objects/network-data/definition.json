@@ -69,8 +69,7 @@
     },
     "dst_port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "destination port",
       "disable_correlation": true,
@@ -145,8 +144,7 @@
     },
     "src_port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "source port",
       "disable_correlation": true,
@@ -163,5 +161,5 @@
     "data"
   ],
   "uuid": "64d5949b-98ac-459d-83b8-4688f45795de",
-  "version": 2
+  "version": 3
 }

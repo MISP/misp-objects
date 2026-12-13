@@ -39,8 +39,7 @@
     },
     "port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Listening Port",
       "misp-attribute": "port",
@@ -66,5 +65,5 @@
     "banner"
   ],
   "uuid": "10b03d93-3694-4a79-9cd1-4a273746303a",
-  "version": 1
+  "version": 2
 }

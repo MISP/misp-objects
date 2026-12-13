@@ -75,8 +75,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port",
       "disable_correlation": true,
@@ -178,5 +177,5 @@
     "ip"
   ],
   "uuid": "0f0a6def-a351-4d3b-9868-d732f6f4666f",
-  "version": 5
+  "version": 6
 }

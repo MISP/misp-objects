@@ -32,8 +32,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port of the netflow",
       "misp-attribute": "port",
@@ -126,8 +125,7 @@
     },
     "src-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Source port of the netflow",
       "misp-attribute": "port",
@@ -155,5 +153,5 @@
     "community-id"
   ],
   "uuid": "bf148c58-3e7e-414e-8de8-5d96379ca77e",
-  "version": 2
+  "version": 3
 }

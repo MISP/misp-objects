@@ -24,8 +24,7 @@
     },
     "dst-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Destination port of the nework connection.",
       "misp-attribute": "port",
@@ -128,8 +127,7 @@
     },
     "src-port": {
       "categories": [
-        "Network activity",
-        "External analysis"
+        "Network activity"
       ],
       "description": "Source port of the nework connection.",
       "misp-attribute": "port",
@@ -148,5 +146,5 @@
     "community-id"
   ],
   "uuid": "af16764b-f8e5-4603-9de1-de34d272f80b",
-  "version": 7
+  "version": 8
 }
