@@ -1,0 +1,221 @@
+{
+  "attributes": {
+    "address-type": {
+      "description": "Address type of the IP address: Anycast, Unicast, Multicast or Broadcast",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "as-name": {
+      "description": "Autonomous system (AS) name",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "asn": {
+      "description": "Autonomous system number (ASN)",
+      "disable_correlation": true,
+      "misp-attribute": "AS",
+      "ui-priority": 1
+    },
+    "city-name": {
+      "description": "City name",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "country-code": {
+      "description": "Two-character country code based on ISO 3166",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "country-name": {
+      "description": "Country name based on ISO 3166",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "domain": {
+      "description": "Internet domain name associated with the IP address range",
+      "disable_correlation": true,
+      "misp-attribute": "domain",
+      "ui-priority": 0
+    },
+    "fraud-score": {
+      "description": "Risk score of the IP address, from 0 to 99; higher is riskier (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "integer",
+      "ui-priority": 1
+    },
+    "ip": {
+      "description": "IP address the information refers to",
+      "misp-attribute": "ip-src",
+      "ui-priority": 1
+    },
+    "is-ai-crawler": {
+      "description": "The IP address is an AI crawler (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "is-bogon": {
+      "description": "The IP address is a bogon, a private or reserved address (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "is-botnet": {
+      "description": "The IP address has been seen as part of a botnet (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-consumer-privacy-network": {
+      "description": "The IP address is part of a consumer privacy network, such as a privacy relay (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "is-data-center": {
+      "description": "The IP address belongs to a data center, hosting provider or transit network (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-enterprise-private-network": {
+      "description": "The IP address is part of an enterprise private network (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "is-proxy": {
+      "description": "The IP address is a proxy. On the Free and Starter plans this covers open proxies only. On Plus and above it also covers VPN and Tor exit points",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-public-proxy": {
+      "description": "The IP address is a public (open) proxy (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-residential-proxy": {
+      "description": "The IP address is a residential proxy (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-scanner": {
+      "description": "The IP address has been seen scanning other systems (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-spammer": {
+      "description": "The IP address has been seen sending spam (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-tor": {
+      "description": "The IP address is a Tor exit node (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-vpn": {
+      "description": "The IP address is a VPN exit point (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "is-web-crawler": {
+      "description": "The IP address is a web crawler (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "is-web-proxy": {
+      "description": "The IP address is a web proxy (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "isp": {
+      "description": "Name of the Internet Service Provider or company using the IP address",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "latitude": {
+      "description": "City latitude in decimal degrees (WGS84); defaults to the capital city latitude if the city is unknown",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "ui-priority": 0
+    },
+    "longitude": {
+      "description": "City longitude in decimal degrees (WGS84); defaults to the capital city longitude if the city is unknown",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "ui-priority": 0
+    },
+    "proxy-last-seen": {
+      "description": "Number of days since the IP address was last seen as a proxy (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "counter",
+      "ui-priority": 0
+    },
+    "proxy-provider": {
+      "description": "Name of the proxy or VPN provider, where one is known (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "proxy-threat": {
+      "description": "Threat type associated with the IP address, such as SPAM, SCANNER or BOTNET (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "proxy-type": {
+      "description": "Proxy type code of the IP address, such as VPN, TOR, DCH, PUB, WEB, SES, RES, CPN or EPN (Security plan)",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "region-name": {
+      "description": "Region or state name",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "time-zone": {
+      "description": "UTC offset of the time zone, with DST applied, such as -08:00",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "usage-type": {
+      "description": "Usage type classification of the ISP or company, such as COM, ORG, GOV, MIL, EDU, LIB, CDN, ISP, MOB, DCH (data center, web hosting or transit), SES (search engine spider), AIC (AI crawler), RSV (reserved) or a combination such as ISP/MOB",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "zip-code": {
+      "description": "ZIP or postal code",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    }
+  },
+  "description": "IP address information from IP2Location.io: country, region, city, coordinates, ZIP code, time zone, ASN and AS name, ISP, domain, usage type, address type and an is_proxy flag. The Security plan adds the proxy detail (type, provider, threat, last seen and VPN, Tor, data center, residential and other flags) and a fraud score.",
+  "meta-category": "network",
+  "name": "ip2location-io-ip",
+  "required": [
+    "ip"
+  ],
+  "uuid": "cf17bb8e-6214-45b1-a55b-cb7824da934b",
+  "version": 1
+}
