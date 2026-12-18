@@ -2997,7 +2997,39 @@
         "misp"
       ],
       "name": "has-index-entry"
+    },
+    {
+      "description": "The source authority exercises regulatory oversight of the target entity or activity.",
+      "format": [
+        "misp"
+      ],
+      "name": "regulates",
+      "opposite": "regulated-by"
+    },
+    {
+      "description": "The source entity or activity is subject to regulatory oversight by the target authority.",
+      "format": [
+        "misp"
+      ],
+      "name": "regulated-by",
+      "opposite": "regulates"
+    },
+    {
+      "description": "The source payment processor processes payments on behalf of the target client.",
+      "format": [
+        "misp"
+      ],
+      "name": "processes-payments-for",
+      "opposite": "uses-payment-processor"
+    },
+    {
+      "description": "The source client uses the target provider to process payments on its behalf.",
+      "format": [
+        "misp"
+      ],
+      "name": "uses-payment-processor",
+      "opposite": "processes-payments-for"
     }
   ],
-  "version": 58
+  "version": 59
 }
