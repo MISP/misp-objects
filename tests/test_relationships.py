@@ -202,6 +202,17 @@ class RelationshipValidationTests(unittest.TestCase):
                 self.assertIn("misp", relationships[name]["format"])
                 self.assertNotIn("opposite", relationships[name])
 
+    def test_financial_relationships(self):
+        roles = {item["name"]: item for item in CATALOGUE["values"]}
+        for source, inverse in [("regulates", "regulated-by"),
+                                ("processes-payments-for", "uses-payment-processor")]:
+            with self.subTest(role=source):
+                self.assertEqual(roles[source]["opposite"], inverse)
+                self.assertEqual(roles[inverse]["opposite"], source)
+                self.assertEqual(roles[source]["format"], ["misp"])
+                self.assertEqual(roles[inverse]["format"], ["misp"])
+        self.assertIn("program", roles["processed-by"]["description"])
+
     def test_infrastructure_endpoint_pairs(self):
         relationships = {item["name"]: item for item in CATALOGUE["values"]}
         for name, opposite in [

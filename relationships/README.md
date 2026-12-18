@@ -114,6 +114,24 @@ Use `references` for a general citation. Use `publishes` when the source
 acts as the publisher. A single edition can index many subjects without
 listing declarations for them. None of these three roles implies a reverse link.
 
+## Financial oversight and payment processing
+
+Version 59 adds two pairs of reciprocal relationships. For example, a bank
+can contract with a payment processor while both answer to the same authority.
+
+| Source → relationship → target | Reverse relationship |
+| --- | --- |
+| `authority → regulates → bank` | `bank → regulated-by → authority` |
+| `processor → processes-payments-for → bank` | `bank → uses-payment-processor → processor` |
+
+Regulatory oversight alone implies neither ownership nor operational control.
+Use `reports-to` to identify a report recipient. A trade association can
+receive reports from members without regulating them.
+
+The payment roles identify a service arrangement. They say nothing about
+the payer, payee or outcome of an individual transaction. Keep `processed-by`
+for processing by a program and `served-by` for a general service provider.
+
 ## Validation
 
 From the repository root, run:
