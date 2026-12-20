@@ -5,7 +5,7 @@
         "Persistence mechanism",
         "Artifacts dropped"
       ],
-      "description": "Data stored in the registry key",
+      "description": "Data stored in the registry value, as shown in the Data column of Registry Editor.",
       "misp-attribute": "text",
       "ui-priority": 1
     },
@@ -14,7 +14,7 @@
         "Persistence mechanism",
         "Artifacts dropped"
       ],
-      "description": "Registry value type",
+      "description": "Type of the registry value, such as REG_SZ or REG_DWORD.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "sane_default": [
@@ -50,7 +50,7 @@
         "Persistence mechanism",
         "Artifacts dropped"
       ],
-      "description": "Full key path",
+      "description": "Full registry key path, including the root key. Exclude the value name.",
       "misp-attribute": "regkey",
       "ui-priority": 1
     },
@@ -67,7 +67,7 @@
         "Persistence mechanism",
         "Artifacts dropped"
       ],
-      "description": "Name of the registry key",
+      "description": "Registry value name as shown in the Name column of Registry Editor. Omit for an unnamed value.",
       "misp-attribute": "text",
       "ui-priority": 1
     },
@@ -94,7 +94,7 @@
       "ui-priority": 0
     }
   },
-  "description": "Registry key object describing a Windows registry key with value and last-modified timestamp",
+  "description": "A Windows registry key and its optional last-modified time. For one value, use name, data and data-type. For multiple values, add a 'contains' reference to each registry-key-value object.",
   "meta-category": "file",
   "name": "registry-key",
   "requiredOneOf": [
@@ -103,5 +103,5 @@
     "data"
   ],
   "uuid": "8b3228ad-6d82-4fe6-b2ae-05426308f1d5",
-  "version": 5
+  "version": 6
 }
