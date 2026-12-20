@@ -90,7 +90,7 @@
       "ui-priority": 0
     },
     "is-proxy": {
-      "description": "The IP address is a proxy. On the Free and Starter plans this covers open proxies only. On Plus and above it also covers VPN and Tor exit points",
+      "description": "The IP address is a proxy. On the Free and Starter plans this detects public proxies, web proxies and Tor. VPN and other proxy types need the Plus plan or higher. The proxy.* details are available on the Security plan only",
       "disable_correlation": true,
       "misp-attribute": "boolean",
       "ui-priority": 1
@@ -217,5 +217,5 @@
     "ip"
   ],
   "uuid": "cf17bb8e-6214-45b1-a55b-cb7824da934b",
-  "version": 1
+  "version": 2
 }
