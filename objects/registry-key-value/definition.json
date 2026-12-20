@@ -4,7 +4,7 @@
       "categories": [
         "Persistence mechanism"
       ],
-      "description": "Data stored in the registry key value",
+      "description": "Data stored in the registry value, as shown in the Data column of Registry Editor.",
       "misp-attribute": "text",
       "ui-priority": 1
     },
@@ -12,7 +12,7 @@
       "categories": [
         "Persistence mechanism"
       ],
-      "description": "Registry key value type",
+      "description": "Type of the registry value, such as REG_SZ or REG_DWORD.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "sane_default": [
@@ -37,17 +37,17 @@
       "categories": [
         "Persistence mechanism"
       ],
-      "description": "Name of the registry key value",
+      "description": "Registry value name as shown in the Name column of Registry Editor. Omit for an unnamed value.",
       "misp-attribute": "text",
       "ui-priority": 1
     }
   },
-  "description": "Registry key value object describing a Windows registry key value, with its data, data type and name values. To be used when a registry key has multiple values.",
+  "description": "One Windows registry value with its data and optional name and type. For multiple values, create one object per value and reference each from the parent registry-key using 'contains'.",
   "meta-category": "file",
   "name": "registry-key-value",
   "requiredOneOf": [
     "data"
   ],
   "uuid": "4626a273-72c1-48d3-8595-ff48ea2277f7",
-  "version": 1
+  "version": 2
 }
