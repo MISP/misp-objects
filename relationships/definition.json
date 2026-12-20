@@ -3029,7 +3029,39 @@
       ],
       "name": "uses-payment-processor",
       "opposite": "processes-payments-for"
+    },
+    {
+      "description": "The source cites the target for context without asserting that it supports or contradicts a judgment.",
+      "format": [
+        "misp"
+      ],
+      "name": "cites",
+      "opposite": "cited-by"
+    },
+    {
+      "description": "The target cites the source for context without asserting that it supports or contradicts a judgment.",
+      "format": [
+        "misp"
+      ],
+      "name": "cited-by",
+      "opposite": "cites"
+    },
+    {
+      "description": "The source provides evidence against the target judgment.",
+      "format": [
+        "misp"
+      ],
+      "name": "contradicts",
+      "opposite": "contradicted-by"
+    },
+    {
+      "description": "The target provides evidence against the source judgment.",
+      "format": [
+        "misp"
+      ],
+      "name": "contradicted-by",
+      "opposite": "contradicts"
     }
   ],
-  "version": 59
+  "version": 60
 }

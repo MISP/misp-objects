@@ -1,0 +1,84 @@
+{
+  "attributes": {
+    "channel": {
+      "description": "Platform, corpus or other bounded source population.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "collected-at": {
+      "description": "When the review or attempted acquisition occurred, UTC.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "coverage": {
+      "description": "Use no-match only for a completed search in the stated scope. Record inaccessible and unexamined sources separately.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9,
+      "values_list": [
+        "observed",
+        "no-match",
+        "unavailable",
+        "not-examined",
+        "unknown"
+      ]
+    },
+    "language": {
+      "description": "Language of the searched material, preferably a BCP 47 code. Record translation in method.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "limitations": {
+      "description": "Missing data, access constraints, denominator and bounds on comparison.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "method": {
+      "description": "Search procedure, version, sampling and exclusions as permitted.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "question": {
+      "description": "What the collector sought and the inclusion rule.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "window-end": {
+      "description": "Exclusive end of the material covered, UTC.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "window-start": {
+      "description": "Inclusive beginning of the material covered, UTC.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 6
+    }
+  },
+  "description": "Scope and outcome of a collection effort for one question and channel. Use describes to link it to a judgment and repeat for each language, time window or access condition.",
+  "meta-category": "misc",
+  "name": "collection-scope",
+  "required": [
+    "question",
+    "channel",
+    "coverage"
+  ],
+  "uuid": "f5242518-42ea-5481-a18a-187398cbb3c7",
+  "version": 1
+}
