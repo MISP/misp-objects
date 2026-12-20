@@ -1,0 +1,81 @@
+{
+  "attributes": {
+    "access": {
+      "description": "Material available to the assessor when they reviewed this contribution.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6,
+      "values_list": [
+        "original",
+        "extract",
+        "restricted",
+        "unavailable",
+        "unknown"
+      ]
+    },
+    "assessed-at": {
+      "description": "Assessment time in UTC.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "assessor": {
+      "description": "Shareable name of the responsible team or role. Omit protected identities.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "contribution": {
+      "description": "How this passage bears on this particular judgment.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10,
+      "values_list": [
+        "support",
+        "contrary",
+        "context"
+      ]
+    },
+    "dependence": {
+      "description": "Relationship to other evidence used for the same claim. Independence requires an explicit comparison.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9,
+      "values_list": [
+        "shared-origin",
+        "partially-shared",
+        "independent",
+        "unknown"
+      ]
+    },
+    "locator": {
+      "description": "Page, paragraph, timecode or record key within the cited source.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "rationale": {
+      "description": "Explain overlap or independence, comparison set, new material and limitations. Separate distinct contributions.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    }
+  },
+  "description": "One analyst assessment of one source passage for one judgment. Link the judgment with describes, the passage or report with references and known original material with based-on.",
+  "meta-category": "misc",
+  "name": "evidence-use",
+  "required": [
+    "contribution",
+    "dependence",
+    "rationale"
+  ],
+  "uuid": "ce2469bf-d7e7-52d3-a567-efec4a511882",
+  "version": 1
+}
