@@ -39,3 +39,14 @@ A public page can be unavailable at review time. An authorised reviewer may insp
 4. For a response, describe the proposed action in `course-of-action.objective` and `description`. Record the actual intervention, time, observed result and remaining uncertainty in a dated Note or Event Report. A count of impressions gives no direct measure of persuasion.
 
 See the [EEAS practical guide, pp. 8–9 and 13–14](https://www.eeas.europa.eu/sites/default/files/documents/2024/EEAS-DataTeam-OsintGuidelines-04-Digital.pdf#page=8) for collection planning and preservation.
+
+## Keep an account, a finding and an assessment distinct
+
+The [Special Counsel’s report, Volume I, p. 2](https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=10) explains why a failure to establish a proposition can coexist with evidence for it. [Appendix C](https://www.justice.gov/archives/sco/file/1373816/dl?inline=#page=417) distinguishes written responses from the investigators’ evaluation. The following example is fictional.
+
+1. An interview summary records that a coordinator remembers a call in May but cannot recall discussing a joint announcement. Create an `investigative-statement` with `record-form` set to `interview-summary`. Put the interview date in `statement-time`, the reported month in `reported-time` and the releasable record and paragraph in `locator`. Preserve the uncertainty in `statement`. Use `references` to link the source report.
+2. The review board finds that the call occurred, but finds insufficient evidence of an agreement. Create two `investigative-finding` objects. For each, record the board as `authority`, the precise `proposition`, the qualified `finding` and the passage in `locator`. Record the board’s definition of agreement in `standard` if supplied. Use `references` to link the board report. Keep a referral or charging decision separate.
+3. For an independent assessment of agreement, create an `intelligence-judgment`. An `evidence-use` can link to that judgment with `describes` and to the statement with `references`. Explain why the call log supports contact but cannot establish what was discussed. A later report repeating the interview shares its origin.
+4. Preserve later corrections as separate records. Use `supersedes` when a source replaces its own account. Use `contradicts` for conflicting accounts that remain on record. Use an Analyst Data Opinion for disagreement with a reviewer’s Note.
+
+Use separate records for the original language and a translation where needed. Restrict source records, extracts, locators, roles and links to their authorised audiences. A pseudonym or an identifier can still identify a witness in context.
