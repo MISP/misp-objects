@@ -1,0 +1,123 @@
+{
+  "attributes": {
+    "auth-type": {
+      "description": "Authentication mechanism used by the MCP server (for example none, oauth2, bearer, or api-key).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "command": {
+      "description": "Executable command used to launch a local stdio MCP server.",
+      "disable_correlation": false,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "command-line": {
+      "description": "Full command line including arguments used to launch the MCP server process.",
+      "disable_correlation": false,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "description": {
+      "description": "Free-text summary of the MCP server, observed behavior, or security relevance.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "first-seen": {
+      "description": "First time this MCP server was observed.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "last-seen": {
+      "description": "Most recent time this MCP server was observed.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "name": {
+      "description": "Logical or configured display name of the MCP server.",
+      "disable_correlation": false,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "oauth-issuer": {
+      "description": "Expected OAuth/OIDC issuer URL configured for a remote MCP server.",
+      "disable_correlation": false,
+      "misp-attribute": "url",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "package-name": {
+      "description": "Package identifier distributing the MCP server (for example an npm package, PyPI distribution, or container image).",
+      "disable_correlation": false,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "package-version": {
+      "description": "Observed version string of the MCP server package.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "sha256": {
+      "description": "SHA-256 hash of the MCP server package archive, binary, or pinned tool schema manifest.",
+      "disable_correlation": false,
+      "misp-attribute": "sha256",
+      "to_ids": true,
+      "ui-priority": 1
+    },
+    "transport": {
+      "description": "MCP transport protocol used by the server.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "stdio",
+        "sse",
+        "streamable-http"
+      ],
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "trust-status": {
+      "description": "Analyst assessment of the MCP server trust state.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "trusted",
+        "unverified",
+        "suspicious",
+        "malicious"
+      ],
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "url": {
+      "description": "Endpoint URL for a remote HTTP/SSE MCP server.",
+      "disable_correlation": false,
+      "misp-attribute": "url",
+      "to_ids": true,
+      "ui-priority": 1
+    }
+  },
+  "description": "A Model Context Protocol (MCP) server configuration, package identity, transport endpoint, and trust assessment observed during threat hunting or incident response.",
+  "meta-category": "misc",
+  "name": "mcp-server",
+  "requiredOneOf": [
+    "name",
+    "package-name",
+    "url"
+  ],
+  "uuid": "553aee17-9438-40e5-b11e-9bb5f4b9fb66",
+  "version": 1
+}
