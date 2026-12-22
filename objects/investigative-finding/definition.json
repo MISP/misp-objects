@@ -1,0 +1,71 @@
+{
+  "attributes": {
+    "as-of": {
+      "description": "Cutoff or date of the finding at the precision given by the source. Prefer ISO 8601, for example 2024-06 for a month.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "authority": {
+      "description": "Issuing body, office or shareable role responsible for this finding.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "basis": {
+      "description": "Reasons given by the source, including material counterevidence, alternatives or policy limits.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "finding": {
+      "description": "What the cited authority concluded or expressly left undecided about this proposition. Preserve qualifications. Record procedural actions separately.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "limitations": {
+      "description": "Material limits on interpretation, including redactions, translation, missing context or uncertain dates. Do not reconstruct withheld content.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "locator": {
+      "description": "Source reference and precise location, such as a report edition, volume, page and footnote or a transcript record and question number. Use only a releasable reference.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "proposition": {
+      "description": "One proposition under review. Preserve its polarity, participants, time span and scope. Separate contact, knowledge, intent and agreement.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "standard": {
+      "description": "Criterion or evidentiary threshold actually applied, including the source’s definition of contested terms. Omit if unstated.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    }
+  },
+  "description": "One attributed conclusion in an investigation, with the proposition, applicable standard and source location. Use intelligence-judgment for the reviewing analyst’s own assessment.",
+  "meta-category": "misc",
+  "name": "investigative-finding",
+  "required": [
+    "proposition",
+    "finding",
+    "authority",
+    "locator"
+  ],
+  "uuid": "b4138df0-b955-4591-a772-5d5f2cd2911a",
+  "version": 1
+}

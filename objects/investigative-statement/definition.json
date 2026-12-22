@@ -1,0 +1,92 @@
+{
+  "attributes": {
+    "knowledge-basis": {
+      "description": "Basis stated for this part of the account. Separate direct observation from information relayed by another person or inferred later.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6,
+      "values_list": [
+        "first-hand",
+        "relayed",
+        "inferred",
+        "unknown"
+      ]
+    },
+    "limitations": {
+      "description": "Material limits on interpretation, including redactions, translation, missing context or uncertain dates. Do not reconstruct withheld content.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "locator": {
+      "description": "Source reference and precise location, such as a report edition, volume, page and footnote or a transcript record and question number. Use only a releasable reference.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "question": {
+      "description": "Question or topic addressed. Keep the question separate from the answer and any assumptions in the question.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "record-form": {
+      "description": "Form of the source actually reviewed. An interview summary may paraphrase the speaker.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9,
+      "values_list": [
+        "interview-summary",
+        "transcript",
+        "written-response",
+        "declaration",
+        "correspondence",
+        "public-statement",
+        "other"
+      ]
+    },
+    "reported-time": {
+      "description": "When the described event allegedly occurred. Preserve ranges, approximate dates and the reported time zone.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "speaker": {
+      "description": "Shareable speaker role or case-local pseudonym. Omit when identification is restricted.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "statement": {
+      "description": "A permitted extract or clearly marked summary of one account or answer. Preserve uncertainty and distinguish an inability to recall from a denial.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "statement-time": {
+      "description": "When the account was given, at the precision supplied by the source. Prefer ISO 8601. Omit when only the publication date is known.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    }
+  },
+  "description": "One attributed account or response to a question, preserving its source, wording and timing separately from any finding about its accuracy.",
+  "meta-category": "misc",
+  "name": "investigative-statement",
+  "required": [
+    "statement",
+    "record-form",
+    "locator"
+  ],
+  "uuid": "aa765bb7-959a-4395-83fb-cfbfe64c290e",
+  "version": 1
+}
