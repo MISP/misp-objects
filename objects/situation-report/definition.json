@@ -1,0 +1,111 @@
+{
+  "attributes": {
+    "as-of": {
+      "description": "Cutoff time for the status assessment, which can differ from the period end.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "assessment": {
+      "description": "Evaluation by the reporting authority. Preserve the wording and any qualifications.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "comments": {
+      "description": "General comments, outstanding problems and recommendations.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "external-changes": {
+      "description": "Changes to the threat or external situation since the previous report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "logistics": {
+      "description": "Administrative, supply or other logistical issues affecting the reported situation.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "map-reference": {
+      "description": "Map, sheet or other geographic reference used in the report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 4
+    },
+    "originator": {
+      "description": "Organization or unit issuing the report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "own-changes": {
+      "description": "Changes in the reporting organization or its partners, including status and readiness by unit.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "period-end": {
+      "description": "End of the reporting period when fully known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "period-start": {
+      "description": "Start of the reporting period when fully known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "raw-report": {
+      "description": "Original situation report, if permitted for this audience.",
+      "disable_correlation": true,
+      "misp-attribute": "attachment",
+      "to_ids": false,
+      "ui-priority": 3
+    },
+    "report-id": {
+      "description": "Identifier of this situation report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "reported-period": {
+      "description": "Original FROM, TO and ASOF values together, including abbreviated date-time groups.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    }
+  },
+  "description": "A situation report (SITREP) recording changes, readiness and the reporting authority’s assessment for a period (FM 34-35, Figure C-12).",
+  "meta-category": "misc",
+  "name": "situation-report",
+  "requiredOneOf": [
+    "external-changes",
+    "own-changes",
+    "logistics",
+    "comments",
+    "assessment",
+    "raw-report"
+  ],
+  "uuid": "4acb9a43-0259-4ead-abed-0ff949c5e9a8",
+  "version": 1
+}

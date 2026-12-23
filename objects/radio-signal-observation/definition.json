@@ -1,0 +1,128 @@
+{
+  "attributes": {
+    "bandwidth-hz": {
+      "description": "Reported signal bandwidth in hertz.",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "call-sign": {
+      "description": "Call sign associated with this signal in the source.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "collector-reference": {
+      "description": "Shareable reference to the collection record, receiver or mission.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "emitter-designation": {
+      "description": "Reported emitter name or designation, preserving uncertainty.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "emitter-location": {
+      "description": "Emitter location estimate as issued, including the location category and coordinate reference.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "frequency-hz": {
+      "description": "Single reported frequency in hertz. Leave unset if only band limits are known.",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "location-uncertainty": {
+      "description": "Reported radius or ellipse dimensions, units, orientation and reference direction for this estimate.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "lower-frequency-hz": {
+      "description": "Lower limit of the reported frequency range in hertz.",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "reported-time": {
+      "description": "Reported detection and end times, retaining partial date-time groups and unknown bounds.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "signal-id": {
+      "description": "Identifier assigned to the signal in the report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "signal-strength": {
+      "description": "Signal strength with the original unit or rating scale, including a reported RSS code.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "sorting-code": {
+      "description": "Electronic intelligence notation or sorting code supplied by the source.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "source-format": {
+      "description": "Format of the source message when known.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "MIJIFEEDER",
+        "TACREP",
+        "TACELINT"
+      ],
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "source-reference": {
+      "description": "Reference to the source message, log or report, including the entry number when available.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "upper-frequency-hz": {
+      "description": "Upper limit of the reported frequency range in hertz.",
+      "disable_correlation": true,
+      "misp-attribute": "float",
+      "to_ids": false,
+      "ui-priority": 7
+    }
+  },
+  "description": "One reported radio signal or frequency range, independent of any assessment of interference. Based on MIJIFEEDER, TACREP and TACELINT (FM 34-35, Figures C-1, C-5 and C-8).",
+  "meta-category": "misc",
+  "name": "radio-signal-observation",
+  "requiredOneOf": [
+    "signal-id",
+    "sorting-code",
+    "frequency-hz",
+    "lower-frequency-hz",
+    "upper-frequency-hz",
+    "emitter-designation",
+    "call-sign"
+  ],
+  "uuid": "8117e45e-de89-466e-9bf9-95cd0672830a",
+  "version": 1
+}

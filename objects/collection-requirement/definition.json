@@ -1,0 +1,66 @@
+{
+  "attributes": {
+    "indicator": {
+      "description": "One condition the plan identifies as relevant to the question. Its inclusion here does not establish that it occurred.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "plan-reference": {
+      "description": "Plan or annex identifier and edition that give the requirement its context.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "priority": {
+      "description": "Priority assigned by the requester, retaining the local scale.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "question": {
+      "description": "One intelligence question as stated by the requester.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "requester": {
+      "description": "Office or role responsible for the question.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "requirement-id": {
+      "description": "Identifier assigned to the requirement within the source plan.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "requirement-type": {
+      "description": "Designation used in the plan. PIR denotes a priority intelligence requirement and IR an information requirement.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "PIR",
+        "IR"
+      ],
+      "to_ids": false,
+      "ui-priority": 9
+    }
+  },
+  "description": "One priority intelligence requirement (PIR) or information requirement (IR) and its indicators from an intelligence annex or collection plan (FM 34-35, Figures C-14, C-16, C-17 and C-20).",
+  "meta-category": "misc",
+  "name": "collection-requirement",
+  "required": [
+    "question"
+  ],
+  "uuid": "94b16ebd-5ae3-44ad-83ab-2b836d3b694b",
+  "version": 1
+}

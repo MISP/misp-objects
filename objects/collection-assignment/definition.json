@@ -1,0 +1,94 @@
+{
+  "attributes": {
+    "agency": {
+      "description": "Agency, team or office assigned this item. Record separate agencies in separate objects.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "answer-reference": {
+      "description": "Reference to the answer or report associated with the receipt time for this entry.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "assigned-at": {
+      "description": "Time the request was assigned to this agency.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "indicator": {
+      "description": "Indicator addressed by this assignment when the plan distinguishes several for the question.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "received-at": {
+      "description": "Time an answer was received from this agency, if known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "remarks": {
+      "description": "Additional coordination notes, including qualifications on reporting or receipt times.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 4
+    },
+    "report-to": {
+      "description": "Destination for the report as specified on the worksheet.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "reporting-time": {
+      "description": "Time or schedule for reporting as written, including relative times and instructions such as “as obtained”.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "request-id": {
+      "description": "Request number on the coordination card or agency chart.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "requirement-id": {
+      "description": "Reference to the parent PIR or IR, including the plan identifier if needed.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "specific-information": {
+      "description": "Specific information sought from this agency for this entry.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    }
+  },
+  "description": "A collection assignment for one agency and one requirement or request on a worksheet or coordination card (FM 34-35, Figures C-16 to C-20).",
+  "meta-category": "misc",
+  "name": "collection-assignment",
+  "required": [
+    "agency"
+  ],
+  "requiredOneOf": [
+    "requirement-id",
+    "request-id",
+    "specific-information"
+  ],
+  "uuid": "4ed38fd6-e689-41ab-865c-49debf8633c6",
+  "version": 1
+}

@@ -1,0 +1,98 @@
+{
+  "attributes": {
+    "activity": {
+      "description": "Observed activity, including direction and speed of movement when given.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "details": {
+      "description": "Amplifying details and limitations on what the observer could identify.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "equipment": {
+      "description": "Equipment associated with this sighting. Keep any count with its description.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "location": {
+      "description": "Location as reported, including the coordinate system or grid reference when supplied.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "observer": {
+      "description": "Releasable identifier or role of the observer or reporting source.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "reported-time": {
+      "description": "Time or interval of the observation as reported. Preserve abbreviated date-time groups and any uncertainty.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "size": {
+      "description": "Reported quantity or size, preserving estimates and ranges.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "source-format": {
+      "description": "Format of the original report when known. SALUTE identifies a spot report using size, activity, location, unit, time and equipment.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "TACREP",
+        "SITREP",
+        "SALUTE"
+      ],
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "source-reference": {
+      "description": "Reference to the source message, log or report, including the entry number when available.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "subject": {
+      "description": "Type or identifier of the observed person, group, vehicle or other subject.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "unit": {
+      "description": "Unit, organization or markings associated with the subject, as reported.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    }
+  },
+  "description": "One reported sighting from a tactical report (TACREP), situation report (SITREP) or SALUTE spot report (FM 34-35, Figures C-5, C-12 and C-15).",
+  "meta-category": "misc",
+  "name": "field-observation",
+  "requiredOneOf": [
+    "subject",
+    "activity",
+    "unit",
+    "equipment"
+  ],
+  "uuid": "1311c3a4-8f6f-40fd-b35f-34e2b1631542",
+  "version": 1
+}

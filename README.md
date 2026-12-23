@@ -152,6 +152,8 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/citizenship-document](https://github.com/MISP/misp-objects/blob/main/objects/citizenship-document/definition.json) - A document attesting a person's citizenship or nationality, including citizenship, naturalisation, registration and nationality certificates, and other documents serving as citizenship evidence in the relevant jurisdiction. Supports paper and electronic documents, local naming and numbering conventions, and incomplete records. A residence permit or a place of birth alone does not establish citizenship.
 - [objects/cloth](https://github.com/MISP/misp-objects/blob/main/objects/cloth/definition.json) - Describes clothes a natural person wears.
 - [objects/coin-address](https://github.com/MISP/misp-objects/blob/main/objects/coin-address/definition.json) - An address used in a cryptocurrency.
+- [objects/collection-assignment](https://github.com/MISP/misp-objects/blob/main/objects/collection-assignment/definition.json) - A collection assignment for one agency and one requirement or request on a worksheet or coordination card (FM 34-35, Figures C-16 to C-20).
+- [objects/collection-requirement](https://github.com/MISP/misp-objects/blob/main/objects/collection-requirement/definition.json) - One priority intelligence requirement (PIR) or information requirement (IR) and its indicators from an intelligence annex or collection plan (FM 34-35, Figures C-14, C-16, C-17 and C-20).
 - [objects/collection-scope](https://github.com/MISP/misp-objects/blob/main/objects/collection-scope/definition.json) - Scope and outcome of a collection effort for one question and channel. Use describes to link it to a judgment and repeat for each language, time window or access condition.
 - [objects/command](https://github.com/MISP/misp-objects/blob/main/objects/command/definition.json) - Command functionalities related to specific commands executed by a program, whether it is malicious or not. Command-line are attached to this object for the related commands.
 - [objects/command-line](https://github.com/MISP/misp-objects/blob/main/objects/command-line/definition.json) - Command line and options related to a specific command executed by a program, whether it is malicious or not.
@@ -227,6 +229,7 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/facial-composite](https://github.com/MISP/misp-objects/blob/main/objects/facial-composite/definition.json) - An object which describes a facial composite.
 - [objects/fail2ban](https://github.com/MISP/misp-objects/blob/main/objects/fail2ban/definition.json) - Fail2ban event.
 - [objects/favicon](https://github.com/MISP/misp-objects/blob/main/objects/favicon/definition.json) - A favicon, also known as a shortcut icon, website icon, tab icon, URL icon, or bookmark icon, is a file containing one or more small icons, associated with a particular website or web page. The object template can include the murmur3 hash of the favicon to facilitate correlation.
+- [objects/field-observation](https://github.com/MISP/misp-objects/blob/main/objects/field-observation/definition.json) - One reported sighting from a tactical report (TACREP), situation report (SITREP) or SALUTE spot report (FM 34-35, Figures C-5, C-12 and C-15).
 - [objects/file](https://github.com/MISP/misp-objects/blob/main/objects/file/definition.json) - File object describing a file with meta-information.
 - [objects/flowintel-case](https://github.com/MISP/misp-objects/blob/main/objects/flowintel-case/definition.json) - A case as defined by flowintel.
 - [objects/flowintel-task](https://github.com/MISP/misp-objects/blob/main/objects/flowintel-task/definition.json) - A task as defined by flowintel.
@@ -414,6 +417,8 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/python-evtx-event-log](https://github.com/MISP/misp-objects/blob/main/objects/python-evtx-event-log/definition.json) - Event log object template to share information of the activities conducted on a system. The object template is mapped with the python-etvx module. https://github.com/williballenthin/python-evtx.
 - [objects/query](https://github.com/MISP/misp-objects/blob/main/objects/query/definition.json) - An object describing a query, along with its format.
 - [objects/r2graphity](https://github.com/MISP/misp-objects/blob/main/objects/r2graphity/definition.json) - Indicators extracted from files using radare2 and graphml.
+- [objects/radio-interference](https://github.com/MISP/misp-objects/blob/main/objects/radio-interference/definition.json) - One report of radio interference and its effects on a receiving system, based on the MIJIFEEDER format (FM 34-35, Figure C-1).
+- [objects/radio-signal-observation](https://github.com/MISP/misp-objects/blob/main/objects/radio-signal-observation/definition.json) - One reported radio signal or frequency range, independent of any assessment of interference. Based on MIJIFEEDER, TACREP and TACELINT (FM 34-35, Figures C-1, C-5 and C-8).
 - [objects/ransom-negotiation](https://github.com/MISP/misp-objects/blob/main/objects/ransom-negotiation/definition.json) - An object to describe ransom negotiations, as seen in ransomware incidents.
 - [objects/ransomware-group-post](https://github.com/MISP/misp-objects/blob/main/objects/ransomware-group-post/definition.json) - Ransomware group post as monitored by ransomlook.io or others.
 - [objects/reddit-account](https://github.com/MISP/misp-objects/blob/main/objects/reddit-account/definition.json) - Reddit account.
@@ -472,6 +477,7 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/sigmf-archive](https://github.com/MISP/misp-objects/blob/main/objects/sigmf-archive/definition.json) - An object representing an archive containing one or multiple recordings in the Signal Metadata Format Specification (SigMF).
 - [objects/sigmf-expanded-recording](https://github.com/MISP/misp-objects/blob/main/objects/sigmf-expanded-recording/definition.json) - An object representing a single IQ/RF sample in the Signal Metadata Format Specification (SigMF).
 - [objects/sigmf-recording](https://github.com/MISP/misp-objects/blob/main/objects/sigmf-recording/definition.json) - An object representing a single IQ/RF sample in the Signal Metadata Format Specification (SigMF).
+- [objects/situation-report](https://github.com/MISP/misp-objects/blob/main/objects/situation-report/definition.json) - A situation report (SITREP) recording changes, readiness and the reporting authority’s assessment for a period (FM 34-35, Figure C-12).
 - [objects/social-media-group](https://github.com/MISP/misp-objects/blob/main/objects/social-media-group/definition.json) - Social media group object template describing a public or private group or channel.
 - [objects/software](https://github.com/MISP/misp-objects/blob/main/objects/software/definition.json) - The Software object represents high-level properties associated with software, including software products. STIX 2.1 - 6.14.
 - [objects/software-package](https://github.com/MISP/misp-objects/blob/main/objects/software-package/definition.json) - Generic software package object template to represent software packages and their state.
@@ -591,6 +597,8 @@ The documentation is automatically generated from the MISP objects template expr
 See [Intelligence requests and reports](docs/intelligence-reporting.md) for a worked example linking requests, replies, equipment entries and summaries.
 
 See [Representing Windows registry keys and values](objects/registry-key/README.md) for examples of single and multiple values.
+
+See [Field observations, situation reports and collection plans](docs/field-reporting.md) for examples and the mapping to FM 34-35, Appendix C.
 
 ## What are the advantages of MISP objects versus existing standards?
 
