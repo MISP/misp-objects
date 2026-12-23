@@ -1,0 +1,90 @@
+{
+  "attributes": {
+    "affected-system": {
+      "description": "Receiver, equipment or service experiencing the disruption.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "effect": {
+      "description": "Reported impact on the affected service or equipment.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "follow-up": {
+      "description": "Subsequent change observed after the response, including any continuing disruption.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "interference-type": {
+      "description": "Classification supplied by the reporter. Leave unset when the cause is unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "meaconing",
+        "intrusion",
+        "jamming",
+        "interference"
+      ],
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "location": {
+      "description": "Reported location of the affected system.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "reported-time": {
+      "description": "Time or interval of the observation as reported. Preserve abbreviated date-time groups and any uncertainty.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "reporting-unit": {
+      "description": "Organization or unit reporting interference, including its call sign if releasable.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "response": {
+      "description": "Action the operator reported taking in response to the disruption.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "source-reference": {
+      "description": "Reference to the source message, log or report, including the entry number when available.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "symptom": {
+      "description": "What the operator heard or observed, preserving the original description.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    }
+  },
+  "description": "One report of radio interference and its effects on a receiving system, based on the MIJIFEEDER format (FM 34-35, Figure C-1).",
+  "meta-category": "misc",
+  "name": "radio-interference",
+  "requiredOneOf": [
+    "symptom",
+    "effect",
+    "interference-type"
+  ],
+  "uuid": "05c50237-1444-4950-8c59-9e2449f1669b",
+  "version": 1
+}
