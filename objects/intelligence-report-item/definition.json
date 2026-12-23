@@ -1,0 +1,56 @@
+{
+  "attributes": {
+    "details": {
+      "description": "Amplifying details specific to this entry, including any qualifications on the count.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "element-id": {
+      "description": "Data element identifier (DE) as printed, including any leading zeros. It is local to the report.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "equipment-model": {
+      "description": "Equipment model (EQPMD) for this entry. Omit if unspecified.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "equipment-name": {
+      "description": "Equipment name or designation (EQPT) as reported.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "quantity": {
+      "description": "Number of units (QTY) of this specific equipment. Record uncertain ranges in details.",
+      "disable_correlation": true,
+      "misp-attribute": "counter",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "target-type": {
+      "description": "Target type or code (TGTTYP) for this entry.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    }
+  },
+  "description": "One equipment entry in an intelligence report (FM 34-35, Figure C-2). Link the report to each entry with includes.",
+  "meta-category": "misc",
+  "name": "intelligence-report-item",
+  "requiredOneOf": [
+    "target-type",
+    "equipment-name",
+    "equipment-model"
+  ],
+  "uuid": "a34d852a-fa77-43ce-8f9f-3cea6ab0574c",
+  "version": 1
+}

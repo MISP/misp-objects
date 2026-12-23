@@ -1,0 +1,85 @@
+{
+  "attributes": {
+    "classification": {
+      "description": "Classification marking as received. Apply MISP distribution controls separately.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "date-time": {
+      "description": "Time this message was issued, when the full timestamp is known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "exercise-name": {
+      "description": "Exercise name from EXER. Omit for actual events.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "message-dtg": {
+      "description": "Original date-time group from MSGID. Preserve abbreviated values when the full timestamp is unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "narrative": {
+      "description": "Answer or status update in NARR. Preserve table rows and their associated notes together.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "originator": {
+      "description": "Unit or organization issuing this message.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "raw-message": {
+      "description": "Original message with its formatting and any abbreviated date-time groups.",
+      "disable_correlation": true,
+      "misp-attribute": "attachment",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "related-report": {
+      "description": "Reference to an earlier message containing the requested information. Keep one complete reference per value.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "request-reference": {
+      "description": "Reference to the original RII. Preserve the complete REF entry, including its letter, originator and date-time group.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "response-id": {
+      "description": "Identifier of this reply, if assigned.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    }
+  },
+  "description": "One Response to Request for Intelligence Information (RRII), including an interim reply or a reference to an earlier report (FM 34-35, Figure C-7).",
+  "meta-category": "misc",
+  "name": "intelligence-response",
+  "requiredOneOf": [
+    "narrative",
+    "related-report",
+    "raw-message"
+  ],
+  "uuid": "f9cce144-d7b4-4317-846f-8bdc3942269d",
+  "version": 1
+}
