@@ -1,0 +1,113 @@
+{
+  "attributes": {
+    "area-of-interest": {
+      "description": "One complete area description (TRCPLOT). Keep coordinates, shape, dimensions and units together.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "classification": {
+      "description": "Classification marking as received. Apply MISP distribution controls separately.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "date-time": {
+      "description": "Time this message was issued, when the full timestamp is known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "desired-time": {
+      "description": "Requested delivery time (DATDES).",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "exercise-name": {
+      "description": "Exercise name from EXER. Omit for actual events.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "latest-time-of-value": {
+      "description": "Latest time at which the information will still be useful (LTIOV).",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "message-dtg": {
+      "description": "Original date-time group from MSGID. Preserve abbreviated values when the full timestamp is unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "mission-priority": {
+      "description": "Mission priority (PRY) as supplied by the requester.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "narrative": {
+      "description": "Question or information requested in NARR.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "originator": {
+      "description": "Unit or organization issuing this message.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "previous-request": {
+      "description": "Reference to the earlier request whose status is being sought.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "raw-message": {
+      "description": "Original message with its formatting and any abbreviated date-time groups.",
+      "disable_correlation": true,
+      "misp-attribute": "attachment",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "remarks": {
+      "description": "Additional instructions such as a request for incremental replies (RMKS).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "request-id": {
+      "description": "Serial number or identifier assigned to this request in MSGID.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    }
+  },
+  "description": "A Request for Intelligence Information (RII) or a status inquiry about an earlier request (FM 34-35, Figure C-6).",
+  "meta-category": "misc",
+  "name": "intelligence-request",
+  "requiredOneOf": [
+    "narrative",
+    "previous-request",
+    "raw-message"
+  ],
+  "uuid": "fb0004f9-4bbb-4bde-a9c8-e18af3a131c7",
+  "version": 1
+}

@@ -1,5 +1,12 @@
 {
   "attributes": {
+    "activity-dtg": {
+      "description": "Original activity date-time group from SOURCE. Use activity-time for a resolved timestamp.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
     "activity-time": {
       "description": "Date-time group (DTG) or timestamp of the observed activity.",
       "disable_correlation": true,
@@ -71,7 +78,7 @@
       "ui-priority": 1
     },
     "enemy-equipment": {
-      "description": "Major enemy equipment observed or assessed.",
+      "description": "Major enemy equipment observed or assessed. Use one linked intelligence-report-item per table row to preserve individual models and quantities.",
       "misp-attribute": "text",
       "multiple": true,
       "ui-priority": 1
@@ -100,6 +107,13 @@
       "misp-attribute": "text",
       "ui-priority": 1
     },
+    "exercise-name": {
+      "description": "Exercise name from EXER. Omit for actual events.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
     "format-reference": {
       "description": "Doctrine, STANAG, SOP or other format reference used to produce the report.",
       "disable_correlation": true,
@@ -113,6 +127,20 @@
       "misp-attribute": "text",
       "multiple": true,
       "ui-priority": 1
+    },
+    "heading": {
+      "description": "Heading of the reported information from HEADING.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "message-dtg": {
+      "description": "Original date-time group from MSGID. Preserve abbreviated values when the full timestamp is unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
     },
     "narrative": {
       "description": "Free text for additional information required for clarification of the report.",
@@ -183,6 +211,13 @@
       "misp-attribute": "text",
       "ui-priority": 1
     },
+    "source-type": {
+      "description": "Type of source as reported in SOURCE, such as a patrol. Use intelligence-source-assessment for a separate evaluation.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
     "sources": {
       "description": "Reliability rating of source and credibility rating of information, or a source summary.",
       "disable_correlation": true,
@@ -206,9 +241,10 @@
   "requiredOneOf": [
     "report-id",
     "date-time",
+    "message-dtg",
     "narrative",
     "raw-report"
   ],
   "uuid": "a88289fe-9afb-54b7-97a6-f51c6a004942",
-  "version": 1
+  "version": 2
 }

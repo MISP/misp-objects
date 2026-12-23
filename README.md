@@ -321,6 +321,11 @@ for a specific attribute. An optional **to_ids** boolean field to disable the ID
 - [objects/instant-message-group](https://github.com/MISP/misp-objects/blob/main/objects/instant-message-group/definition.json) - Instant Message (IM) group object template describing a public or private IM group, channel or conversation.
 - [objects/integrity-impact](https://github.com/MISP/misp-objects/blob/main/objects/integrity-impact/definition.json) - Integrity Impact object as described in STIX 2.1 Incident object extension.
 - [objects/intel471-vulnerability-intelligence](https://github.com/MISP/misp-objects/blob/main/objects/intel471-vulnerability-intelligence/definition.json) - Intel 471 vulnerability intelligence object.
+- [objects/intelligence-report](https://github.com/MISP/misp-objects/blob/main/objects/intelligence-report/definition.json) - Object template for an Intelligence Report (INTREP) based on FM 34-35, FM 101-5-2 and FM 6-99 report/message formats for tactical intelligence reporting and dissemination.
+- [objects/intelligence-report-item](https://github.com/MISP/misp-objects/blob/main/objects/intelligence-report-item/definition.json) - One equipment entry in an intelligence report (FM 34-35, Figure C-2). Link the report to each entry with includes.
+- [objects/intelligence-request](https://github.com/MISP/misp-objects/blob/main/objects/intelligence-request/definition.json) - A Request for Intelligence Information (RII) or a status inquiry about an earlier request (FM 34-35, Figure C-6).
+- [objects/intelligence-response](https://github.com/MISP/misp-objects/blob/main/objects/intelligence-response/definition.json) - One Response to Request for Intelligence Information (RRII), including an interim reply or a reference to an earlier report (FM 34-35, Figure C-7).
+- [objects/intelligence-summary](https://github.com/MISP/misp-objects/blob/main/objects/intelligence-summary/definition.json) - An Intelligence Summary (INTSUM) for a reporting period (FM 34-35, Figure C-3). Link the summary to its source reports with summarizes.
 - [objects/intelmq_event](https://github.com/MISP/misp-objects/blob/main/objects/intelmq_event/definition.json) - IntelMQ Event.
 - [objects/intelmq_report](https://github.com/MISP/misp-objects/blob/main/objects/intelmq_report/definition.json) - IntelMQ Report.
 - [objects/internal-reference](https://github.com/MISP/misp-objects/blob/main/objects/internal-reference/definition.json) - Internal reference.
@@ -582,6 +587,8 @@ When the object is created, the `validate_all.sh` and `jq_all_the_things.sh` is 
 The MISP objects are documented at the following location in [HTML](https://www.misp-project.org/objects.html) and [PDF](https://www.misp-project.org/objects.pdf).
 
 The documentation is automatically generated from the MISP objects template expressed in JSON.
+
+See [Intelligence requests and reports](docs/intelligence-reporting.md) for a worked example linking requests, replies, equipment entries and summaries.
 
 See [Representing Windows registry keys and values](objects/registry-key/README.md) for examples of single and multiple values.
 

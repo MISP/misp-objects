@@ -1,0 +1,85 @@
+{
+  "attributes": {
+    "classification": {
+      "description": "Classification marking as received. Apply MISP distribution controls separately.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "exercise-name": {
+      "description": "Exercise name from EXER. Omit for actual events.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "narrative": {
+      "description": "Overall assessment or unsectioned summary for the period.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "originator": {
+      "description": "Unit or organization issuing this message.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "period-end": {
+      "description": "End of the period covered by this summary, when fully resolved.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "period-start": {
+      "description": "Start of the period covered by this summary, when fully resolved.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "raw-message": {
+      "description": "Original message with its formatting and any abbreviated date-time groups.",
+      "disable_correlation": true,
+      "misp-attribute": "attachment",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "report-id": {
+      "description": "Message serial number or identifier assigned to this summary.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "reported-period": {
+      "description": "Original FROM and TO values together, including abbreviated date-time groups.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "section": {
+      "description": "One heading and its contents, including any amplifying details or explicit statement of nothing significant to report (NSTR).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 1
+    }
+  },
+  "description": "An Intelligence Summary (INTSUM) for a reporting period (FM 34-35, Figure C-3). Link the summary to its source reports with summarizes.",
+  "meta-category": "misc",
+  "name": "intelligence-summary",
+  "requiredOneOf": [
+    "section",
+    "narrative",
+    "raw-message"
+  ],
+  "uuid": "35c62370-053e-47d0-96f0-1d33cd590c80",
+  "version": 1
+}
