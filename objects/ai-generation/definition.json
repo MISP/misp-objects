@@ -1,0 +1,117 @@
+{
+  "attributes": {
+    "access-mode": {
+      "description": "How the user or application accessed the model for this action.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "web",
+        "api",
+        "local",
+        "embedded"
+      ],
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "action": {
+      "description": "What the model did in this step, such as translating a document or generating a caption. Keep the intended purpose separate.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 10
+    },
+    "automation-level": {
+      "description": "Degree of human involvement in carrying out this action. Use assisted for an operator directing the step and automated for a step run without operator intervention.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 5,
+      "values_list": [
+        "assisted",
+        "automated",
+        "unknown"
+      ]
+    },
+    "evidence": {
+      "description": "Basis and limitations of the account, including which details are inferred or disputed. Omit confidential inputs and credentials.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "generation-id": {
+      "description": "Shareable identifier of this generation in the source system. Scope it to the provider or record that issued it.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "model-id": {
+      "description": "Identifier of the model or deployment as recorded by the service.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 6
+    },
+    "model-name": {
+      "description": "Name of the model used for this action. Omit when only a service name is known.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 9
+    },
+    "model-provider": {
+      "description": "Organisation that developed or published the model.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "model-version": {
+      "description": "Model revision or snapshot used for this action.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "purpose": {
+      "description": "Reported purpose of this action in the source’s own terms. Omit when intent is unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 8
+    },
+    "service-provider": {
+      "description": "Operator of the service through which the model was accessed.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 7
+    },
+    "source": {
+      "description": "Shareable link to a record or report supporting this account of the action.",
+      "disable_correlation": true,
+      "misp-attribute": "link",
+      "multiple": true,
+      "to_ids": false,
+      "ui-priority": 5
+    },
+    "timestamp": {
+      "description": "Time of generation in UTC. Omit when only the discovery or publication time is known.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 7
+    }
+  },
+  "description": "One reported use of generative AI to produce or change content. Link inputs and the model with uses, outputs with creates and supporting evidence with supported-by.",
+  "meta-category": "misc",
+  "name": "ai-generation",
+  "required": [
+    "action"
+  ],
+  "uuid": "852c8a00-3777-4a25-9ae3-23cf59dff58d",
+  "version": 1
+}
