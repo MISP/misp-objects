@@ -158,6 +158,12 @@
       "misp-attribute": "boolean",
       "ui-priority": 1
     },
+    "is-ispproxy": {
+      "description": "The IP address is an ISP proxy",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
     "is-mobproxy": {
       "description": "The IP address is a mobile proxy",
       "disable_correlation": true,
@@ -216,6 +222,29 @@
       "description": "The IP address is running a web server",
       "disable_correlation": true,
       "misp-attribute": "boolean",
+      "ui-priority": 1
+    },
+    "ispproxy-confidence": {
+      "description": "Confidence in the ISP proxy detection",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "ui-priority": 0
+    },
+    "ispproxy-last-seen": {
+      "description": "Date the IP address was last seen as an ISP proxy",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "ui-priority": 0
+    },
+    "ispproxy-provider": {
+      "description": "Name of the ISP proxy provider the IP address belongs to",
+      "disable_correlation": true,
+      "misp-attribute": "text",
       "ui-priority": 1
     },
     "mobproxy-confidence": {
@@ -357,12 +386,12 @@
       "ui-priority": 1
     }
   },
-  "description": "IP address intelligence from InternetData: VPN, privacy relay, Tor, hosting, CDN and residential, datacenter, mobile and public proxy detection, each with the provider where one is known, a confidence and the date the address was last seen as such; anycast, mobile carrier, satellite and the services it runs; its reverse DNS hostname, the organization it is registered to and its abuse contact.",
+  "description": "IP address intelligence from InternetData: VPN, privacy relay, Tor, hosting, CDN and residential, datacenter, mobile, ISP and public proxy detection, each with the provider where one is known, a confidence and the date the address was last seen as such; anycast, mobile carrier, satellite and the services it runs; its reverse DNS hostname, the organization it is registered to and its abuse contact.",
   "meta-category": "network",
   "name": "internetdata-ip",
   "required": [
     "ip"
   ],
   "uuid": "c73f5bf4-2c49-44c2-a38c-301718fff3db",
-  "version": 1
+  "version": 2
 }
