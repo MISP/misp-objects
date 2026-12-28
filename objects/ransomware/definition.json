@@ -1,0 +1,64 @@
+{
+  "attributes": {
+    "contact-address": {
+      "categories": [
+        "Attribution",
+        "Social network"
+      ],
+      "description": "Contact (email, TOX ID or chat handle) the group publishes for victims; use a dedicated attribute for each channel.",
+      "misp-attribute": "email-dst",
+      "ui-priority": 0
+    },
+    "contact-domain": {
+      "categories": [
+        "Network activity"
+      ],
+      "description": "Root domain of the group's leak site or negotiation portal, not a specific page.",
+      "misp-attribute": "domain",
+      "ui-priority": 0
+    },
+    "currency": {
+      "categories": [
+        "Financial fraud"
+      ],
+      "description": "Cryptocurrency the group demands, as a ticker (BTC, XMR).",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "currency-address": {
+      "categories": [
+        "Financial fraud"
+      ],
+      "description": "Wallet address the group uses to receive ransoms; for a wallet with known activity prefer a coin-address object.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "first-seen": {
+      "categories": [
+        "Other"
+      ],
+      "description": "When the group was first observed: first victim published or first public report.",
+      "misp-attribute": "datetime",
+      "ui-priority": 0
+    },
+    "ransom-note": {
+      "categories": [
+        "Artifacts dropped"
+      ],
+      "description": "Text of the ransom note dropped by the group, or a reference to a ransom-note object describing it.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    }
+  },
+  "description": "A ransomware group's business card: the contacts, leak-site domain, payment details and first-seen date kept together, so an event can describe the actor behind an incident and not only the artifacts it dropped.",
+  "meta-category": "misc",
+  "name": "ransomware",
+  "requiredOneOf": [
+    "contact-address",
+    "contact-domain",
+    "currency-address",
+    "ransom-note"
+  ],
+  "uuid": "1edaa1b4-0446-4408-8816-287242ca6b84",
+  "version": 1
+}
