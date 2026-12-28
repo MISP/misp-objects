@@ -1,0 +1,161 @@
+{
+  "attributes": {
+    "change-type": {
+      "description": "Kind of change seen against the previous observation of the same tool on the same server.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "sane_default": [
+        "added",
+        "removed",
+        "description-changed",
+        "input-schema-changed",
+        "output-schema-changed",
+        "annotations-changed",
+        "unchanged"
+      ],
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "comment": {
+      "description": "Analyst comment about the tool, its behaviour or why it was recorded.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "definition-sha256": {
+      "description": "SHA-256 of the whole tool definition object as returned in tools/list, serialized as RFC 8785 (JCS) canonical JSON. It changes when the name, title, description, schemas or annotations change.",
+      "disable_correlation": false,
+      "misp-attribute": "sha256",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "description-sha256": {
+      "description": "SHA-256 of the UTF-8 bytes of the tool description exactly as returned in tools/list.",
+      "disable_correlation": false,
+      "misp-attribute": "sha256",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "destructive-hint": {
+      "description": "Value of annotations.destructiveHint as declared by the server. Annotations are hints from the server and are not enforced.",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "first-seen": {
+      "description": "First time this tool definition was observed.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "idempotent-hint": {
+      "description": "Value of annotations.idempotentHint as declared by the server.",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "input-schema": {
+      "description": "JSON Schema of the tool input (inputSchema) as returned in tools/list. Parameter descriptions inside it are also read by the model.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "input-schema-sha256": {
+      "description": "SHA-256 of the tool inputSchema serialized as RFC 8785 (JCS) canonical JSON.",
+      "disable_correlation": false,
+      "misp-attribute": "sha256",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "last-seen": {
+      "description": "Most recent time this tool definition was observed.",
+      "disable_correlation": true,
+      "misp-attribute": "datetime",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "name": {
+      "description": "Tool name as returned by the server in tools/list.",
+      "disable_correlation": false,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "open-world-hint": {
+      "description": "Value of annotations.openWorldHint as declared by the server.",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "output-schema-sha256": {
+      "description": "SHA-256 of the tool outputSchema serialized as RFC 8785 (JCS) canonical JSON, when the tool declares one.",
+      "disable_correlation": false,
+      "misp-attribute": "sha256",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "protocol-version": {
+      "description": "MCP protocol revision in use when the tool list was captured.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "2024-11-05",
+        "2025-03-26",
+        "2025-06-18",
+        "2025-11-25",
+        "2026-07-28"
+      ],
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "read-only-hint": {
+      "description": "Value of annotations.readOnlyHint as declared by the server.",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "title": {
+      "description": "Display title of the tool from its title field, or from annotations.title when only that is set.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 0
+    },
+    "tool-description": {
+      "description": "Tool description exactly as returned in tools/list. The model reads this text, so instructions hidden in it (tool poisoning) are recorded here.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "to_ids": false,
+      "ui-priority": 1
+    },
+    "trust-status": {
+      "description": "Analyst assessment of the tool definition.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "sane_default": [
+        "trusted",
+        "unverified",
+        "suspicious",
+        "malicious"
+      ],
+      "to_ids": false,
+      "ui-priority": 1
+    }
+  },
+  "description": "One tool exposed by a Model Context Protocol (MCP) server, as returned by tools/list: its name, description, schemas, annotations and their hashes. Record one object per observed definition, so a tool that changes between releases or sessions gets a new object with a new definition-sha256. Link it to its mcp-server object with included-in.",
+  "meta-category": "misc",
+  "name": "mcp-tool",
+  "required": [
+    "name"
+  ],
+  "uuid": "a394e9b3-d19c-4530-9c49-7a8bad9a1881",
+  "version": 1
+}
