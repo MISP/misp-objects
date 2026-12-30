@@ -1,0 +1,182 @@
+{
+  "attributes": {
+    "boundary-context": {
+      "description": "Boundary context of the crossing ||[context][@Source→@Target]||, e.g. human, physical, update, auth.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "boundary-source": {
+      "description": "Responsibility sphere the step originates from (topology_boundary.source_sphere), e.g. @External, or ? when unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "boundary-target": {
+      "description": "Responsibility sphere the step reaches (topology_boundary.target_sphere), e.g. @Org, or ? when unknown.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "boundary-transit": {
+      "description": "Carrier sphere that relays the step without being source or target (⇒ transit operator). With several carriers, the relay order is in the path notation.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 0
+    },
+    "candidates": {
+      "description": "Clusters under consideration for an unresolved step. Informational only, not a classification: if one of them can be defended, even weakly, classify the step and state the low confidence in notes (R-UNRES-9).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 0,
+      "values_list": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9",
+        "#10"
+      ]
+    },
+    "cluster": {
+      "description": "The one TLCTC cluster (strategic level) whose generic vulnerability was exploited at this step. Only for a step that succeeded and was outside the rights actually granted (R-SCOPE); blocked attempts are not steps. Absent on unresolved steps. #1 Abuse of Functions, #2 Exploiting Server, #3 Exploiting Client, #4 Identity Theft, #5 Man in the Middle, #6 Flooding Attack, #7 Malware, #8 Physical Attack, #9 Social Engineering, #10 Supply Chain Attack.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1,
+      "values_list": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9",
+        "#10"
+      ]
+    },
+    "data-risk-event": {
+      "description": "Data Risk Event caused by this step. C=loss of confidentiality; I=loss of integrity (Ii=incorrect state, If=misattributed state); A=loss of availability/accessibility (Av=gone or unreachable, Ac=present but unusable, e.g. ransomware). Use I or A when the refinement is unknown. Never on unresolved steps (R-UNRES-5).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 1,
+      "values_list": [
+        "C",
+        "I",
+        "Ii",
+        "If",
+        "A",
+        "Av",
+        "Ac"
+      ]
+    },
+    "delta-t-to-next": {
+      "description": "Attack velocity: time from this step to the next (Δt), e.g. instant, ~14d, <10m, ~hours, ?. Not set on parallel steps: their common Δt is in the followed-by references and in the path notation. The same applies to the time after a whole replication group.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "estimated-count": {
+      "description": "Estimated number of steps in an unresolved gap, e.g. 2-4. Informational only (estimated_count).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "evidence": {
+      "description": "Evidence reference (ticket, log source, intel report, indicator ID) supporting this step.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 0
+    },
+    "fec-executed": {
+      "description": "Foreign Executable Content executed in a general-purpose engine (R-EXEC). When true, this step is #7, or fec-recorded-in-step names the #7 step that records the execution. Data languages such as SQL are not such content.",
+      "disable_correlation": true,
+      "misp-attribute": "boolean",
+      "ui-priority": 0
+    },
+    "fec-recorded-in-step": {
+      "description": "step-id of the #7 step in the same path that records the execution, when fec-executed is set on a step of another cluster (fec_recorded_in_step_id).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "intra-system-boundary": {
+      "description": "Intra-system boundary crossing |[type][@from→@to]|, written as type:from→to, e.g. privilege:@user→@kernel; type is sandbox, privilege, process or hypervisor. Observability annotation, never a classification input (R-INTRA-7).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 0
+    },
+    "notes": {
+      "description": "Analyst notes for this step. Required for unresolved steps: what shows that a step happened, what evidence is missing (R-UNRES-8).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "replication-group": {
+      "description": "Name of the repeated subpath this step belongs to, unique within the attack path. All steps with the same value form one replication group: the same sequence carried out against many targets, recorded once. Only for classified steps; groups do not nest (R-REPL-2).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "replication-multiplier": {
+      "description": "How often the subpath of this group was carried out, the same on every step of the group: ×12 (exact count), ×~500 (estimate), ×? (repeated, count unknown) or ×* (self-propagation: each instance attacks new targets, as a worm does), optionally with the time per generation and the number of generations, e.g. ×*[Δt=~12h][gen=~5]. Never a count of victims or damage (R-REPL-1).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "replication-notes": {
+      "description": "How the subpath spread and what the multiplier is based on (R-REPL-8). Set once, on the first step of the group.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "status": {
+      "description": "classified: a cluster is assigned. unresolved: a step is known to exist but no cluster can be defended, not even weakly (R-UNRES-9); such steps carry no cluster and no DRE.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1,
+      "values_list": [
+        "classified",
+        "unresolved"
+      ]
+    },
+    "step-id": {
+      "description": "Step identifier, unique within the attack path (step_id).",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1
+    },
+    "unresolved-type": {
+      "description": "single: exactly one unresolved step (? operator). gap: one or more unresolved steps (… operator). Unresolved steps only.",
+      "disable_correlation": true,
+      "misp-attribute": "text",
+      "ui-priority": 1,
+      "values_list": [
+        "single",
+        "gap"
+      ]
+    }
+  },
+  "description": "One step of a TLCTC attack path: exactly one cause cluster (Axiom VI) or an unresolved step (? / …) whose cluster cannot yet be defended on the evidence. Link each step to its successor with \"followed-by\" and put the attack velocity Δt in the reference comment. TLCTC v2.8, https://www.tlctc.net",
+  "meta-category": "misc",
+  "name": "tlctc-attack-step",
+  "required": [
+    "step-id"
+  ],
+  "requiredOneOf": [
+    "cluster",
+    "unresolved-type"
+  ],
+  "uuid": "b28f2295-ec5b-4bd8-95dc-a7965b8a1df5",
+  "version": 1
+}
