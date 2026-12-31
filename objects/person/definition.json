@@ -220,7 +220,7 @@
       "values_list": [
         "Suspect",
         "Victim",
-        "Defendent",
+        "Defendant",
         "Accused",
         "Culprit",
         "Accomplice",
@@ -262,5 +262,5 @@
     "handle"
   ],
   "uuid": "a15b0477-e9d1-4b9c-9546-abe78a4f4248",
-  "version": 21
+  "version": 22
 }
