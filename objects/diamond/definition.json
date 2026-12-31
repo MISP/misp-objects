@@ -1,7 +1,7 @@
 {
   "attributes": {
     "Advesary": {
-      "description": "The advesary who attacks the victim",
+      "description": "The adversary who attacks the victim",
       "misp-attribute": "text",
       "ui-priority": 0
     },
@@ -91,7 +91,7 @@
       "ui-priority": 0
     }
   },
-  "description": "A diamond model event object consisting of the four diamond features advesary, infrastructure, capability and victim, several meta-features and ioc attributes.",
+  "description": "A diamond model event object consisting of the four diamond features adversary, infrastructure, capability and victim, several meta-features and ioc attributes.",
   "meta-category": "internal",
   "name": "diamond",
   "required": [
@@ -102,5 +102,5 @@
     "Victim"
   ],
   "uuid": "a9618450-694d-4c73-9f76-35ea0150c19e",
-  "version": 1
+  "version": 2
 }

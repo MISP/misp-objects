@@ -4,7 +4,7 @@
       "categories": [
         "Other"
       ],
-      "description": "The format of the TSR, most probaly RFC3161.",
+      "description": "The format of the TSR, most probably RFC3161.",
       "misp-attribute": "text",
       "sane_default": [
         "RFC3161",
@@ -67,5 +67,5 @@
     "trusted-timestamp-response"
   ],
   "uuid": "cb84ff28-a488-432e-8ba4-f0d54cc91172",
-  "version": 2
+  "version": 3
 }

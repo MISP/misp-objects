@@ -63,7 +63,7 @@
       "ui-priority": 10
     },
     "platform": {
-      "description": "Platform of of the IoT device",
+      "description": "Platform of the IoT device",
       "misp-attribute": "text",
       "sane_default": [
         "mach-aspeed",
@@ -167,5 +167,5 @@
     "picture-device"
   ],
   "uuid": "3de3b92a-859b-431b-9c4f-1a81de1d9637",
-  "version": 3
+  "version": 4
 }

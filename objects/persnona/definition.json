@@ -1,14 +1,14 @@
 {
   "attributes": {
     "actions": {
-      "description": "Actions by this PersNOna or engagement with adversary or relateda party.",
+      "description": "Actions by this persona or engagement with adversary or related party.",
       "disable_correlation": false,
       "misp-attribute": "text",
       "multiple": true,
       "ui-priority": 7
     },
     "alias": {
-      "description": "Aliases or Nicknames of fake PesNOna on differenet media.",
+      "description": "Aliases or Nicknames of fake persona on different media.",
       "disable_correlation": false,
       "misp-attribute": "text",
       "multiple": true,
@@ -99,5 +99,5 @@
     "name"
   ],
   "uuid": "a80828dc-07bf-4d5c-ab82-8160ee5bdd6d",
-  "version": 1
+  "version": 2
 }

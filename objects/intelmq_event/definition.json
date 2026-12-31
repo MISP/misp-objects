@@ -96,12 +96,12 @@
       "ui-priority": 1
     },
     "destination.local_hostname": {
-      "description": "Some sources report a internal hostname within a NAT related to the name configured for a compromized system",
+      "description": "Some sources report a internal hostname within a NAT related to the name configured for a compromised system",
       "misp-attribute": "hostname",
       "ui-priority": 1
     },
     "destination.local_ip": {
-      "description": "Some sources report a internal (NATed) IP address related a compromized system. N.B. RFC1918 IPs are OK here.",
+      "description": "Some sources report a internal (NATed) IP address related to a compromised system. N.B. RFC1918 IPs are OK here.",
       "misp-attribute": "ip-dst",
       "ui-priority": 1
     },
@@ -155,7 +155,7 @@
       "ui-priority": 1
     },
     "event_description.url": {
-      "description": "A description URL is a link to a further description of the the abuse event in question.",
+      "description": "A description URL is a link to a further description of the abuse event in question.",
       "misp-attribute": "url",
       "ui-priority": 1
     },
@@ -355,7 +355,7 @@
       "ui-priority": 1
     },
     "source.local_ip": {
-      "description": "Some sources report a internal (NATed) IP address related a compromised system. N.B. RFC1918 IPs are OK here.",
+      "description": "Some sources report a internal (NATed) IP address related to a compromised system. N.B. RFC1918 IPs are OK here.",
       "misp-attribute": "ip-src",
       "ui-priority": 1
     },
@@ -410,7 +410,7 @@
       "ui-priority": 1
     },
     "time.source": {
-      "description": "The time of occurence of the event as reported the feed (source).",
+      "description": "The time of occurrence of the event as reported by the feed (source).",
       "disable_correlation": true,
       "misp-attribute": "datetime",
       "ui-priority": 1
@@ -425,5 +425,5 @@
   "meta-category": "network",
   "name": "intelmq_event",
   "uuid": "491ac7d2-25a1-4078-8246-b04a132d003d",
-  "version": 5
+  "version": 6
 }

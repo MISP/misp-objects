@@ -132,7 +132,7 @@
       "ui-priority": 1
     },
     "type": {
-      "description": "Type of crytographic materials",
+      "description": "Type of cryptographic materials",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 1,
@@ -171,5 +171,5 @@
     "modulus"
   ],
   "uuid": "50677f82-ec9c-4484-bb29-2519cfe56823",
-  "version": 4
+  "version": 5
 }

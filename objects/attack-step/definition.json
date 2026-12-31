@@ -68,7 +68,7 @@
       "ui-priority": 1
     },
     "succesful": {
-      "description": "Was this attack step succesful?",
+      "description": "Was this attack step successful?",
       "misp-attribute": "boolean",
       "sane_default": [
         "True",
@@ -84,5 +84,5 @@
     "description"
   ],
   "uuid": "F86CD6C4-B89D-454A-95C1-165D456D8A74",
-  "version": 1
+  "version": 2
 }

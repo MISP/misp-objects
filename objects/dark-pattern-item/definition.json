@@ -7,7 +7,7 @@
       "ui-priority": 0
     },
     "gain": {
-      "description": "What is the implementer is gaining by deceiving the user",
+      "description": "What the implementer is gaining by deceiving the user",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0,
@@ -59,5 +59,5 @@
     "screenshot"
   ],
   "uuid": "05755e29-8f5f-464d-bcff-2b4686472769",
-  "version": 2
+  "version": 3
 }

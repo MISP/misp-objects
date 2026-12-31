@@ -91,7 +91,7 @@
       "ui-priority": 1
     },
     "parent-guid": {
-      "description": "The globally unique idenifier of the parent process assigned by the vendor product",
+      "description": "The globally unique identifier of the parent process assigned by the vendor product",
       "misp-attribute": "text",
       "ui-priority": 1
     },
@@ -188,5 +188,5 @@
     "current-directory"
   ],
   "uuid": "02aeef94-ac23-455c-addb-731757ceafb5",
-  "version": 10
+  "version": 11
 }

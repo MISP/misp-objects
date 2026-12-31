@@ -29,7 +29,7 @@
       "ui-priority": 1
     },
     "notes": {
-      "description": "Any other informations",
+      "description": "Any other information",
       "misp-attribute": "text",
       "multiple": true,
       "ui-priority": 1
@@ -55,5 +55,5 @@
     "description"
   ],
   "uuid": "3331aaf4-1007-454e-ba7b-6f39ad67decb",
-  "version": 1
+  "version": 2
 }

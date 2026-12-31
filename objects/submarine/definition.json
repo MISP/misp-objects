@@ -95,7 +95,7 @@
       "ui-priority": 0
     },
     "propulsion": {
-      "description": "The propulsion of the submarine, add multiple if applicabe",
+      "description": "The propulsion of the submarine, add multiple if applicable",
       "misp-attribute": "text",
       "multiple": true,
       "recommended": false,
@@ -145,5 +145,5 @@
     "type"
   ],
   "uuid": "c8e0c039-0ada-486a-b446-2686709e1e28",
-  "version": 2
+  "version": 3
 }
