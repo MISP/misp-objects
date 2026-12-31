@@ -275,7 +275,8 @@
         "misp",
         "stix-2.0"
       ],
-      "name": "mitigates"
+      "name": "mitigates",
+      "opposite": "mitigated-by"
     },
     {
       "description": "This relationship describes a source object which is a variant of the target object",
@@ -3061,7 +3062,260 @@
       ],
       "name": "contradicted-by",
       "opposite": "contradicts"
+    },
+    {
+      "description": "The source SCOR incident or attack path references the target taxonomic element (TEN) as a template for an element in the scenario.",
+      "format": [
+        "misp"
+      ],
+      "name": "TOE"
+    },
+    {
+      "description": "The target is a constituent of the source, such as an analytic that forms part of a detection strategy.",
+      "format": [
+        "misp"
+      ],
+      "name": "composed-of"
+    },
+    {
+      "description": "The target participates in or contributes to the source role, activity or event. For example, a work role can involve a task or skill.",
+      "format": [
+        "misp"
+      ],
+      "name": "involves"
+    },
+    {
+      "description": "The source is a specific instance of the class or template defined by the target, such as an assurance requirement implementing a catalogue control.",
+      "format": [
+        "misp"
+      ],
+      "name": "is-instance-of"
+    },
+    {
+      "description": "The target countermeasure reduces the likelihood or impact of the threat or technique described by the source.",
+      "format": [
+        "misp"
+      ],
+      "name": "mitigated-by",
+      "opposite": "mitigates"
+    },
+    {
+      "description": "The source entry has been withdrawn in favour of the target entry, which replaces it.",
+      "format": [
+        "misp"
+      ],
+      "name": "revoked-by"
+    },
+    {
+      "description": "The source and target share relevant characteristics, such as two frameworks describing similar techniques. The link does not imply equivalence.",
+      "format": [
+        "misp"
+      ],
+      "name": "similar-to"
+    },
+    {
+      "description": "The source describes a specific way to carry out the broader technique described by the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "subtechnique-of"
+    },
+    {
+      "description": "The source examines the target for patterns, anomalies or other features of interest.",
+      "format": [
+        "misp"
+      ],
+      "name": "analyzes"
+    },
+    {
+      "description": "The source confirms the identity of the target or checks that it came from the claimed sender.",
+      "format": [
+        "misp"
+      ],
+      "name": "authenticates"
+    },
+    {
+      "description": "The source sets operating parameters or options on the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "configures"
+    },
+    {
+      "description": "The source removes the target, such as a file, message or registry entry. The underlying data may still be recoverable.",
+      "format": [
+        "misp"
+      ],
+      "name": "deletes"
+    },
+    {
+      "description": "The source transforms the target data into ciphertext.",
+      "format": [
+        "misp"
+      ],
+      "name": "encrypts"
+    },
+    {
+      "description": "The source clears data from the target medium to prevent its recovery.",
+      "format": [
+        "misp"
+      ],
+      "name": "erases"
+    },
+    {
+      "description": "The source assesses the target against criteria such as security requirements.",
+      "format": [
+        "misp"
+      ],
+      "name": "evaluates"
+    },
+    {
+      "description": "The source applies rules to select, allow or exclude items from the target data or traffic.",
+      "format": [
+        "misp"
+      ],
+      "name": "filters"
+    },
+    {
+      "description": "The source reduces the target's exposure to attack, for example by disabling unnecessary services.",
+      "format": [
+        "misp"
+      ],
+      "name": "hardens"
+    },
+    {
+      "description": "The source identifies and records the target asset or configuration in an inventory.",
+      "format": [
+        "misp"
+      ],
+      "name": "inventories"
+    },
+    {
+      "description": "The source separates the target from other resources to control interactions between them.",
+      "format": [
+        "misp"
+      ],
+      "name": "isolates"
+    },
+    {
+      "description": "The source places a bound on the amount, rate or extent of an operation on the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "limits"
+    },
+    {
+      "description": "The source administers the target resource or environment and controls its operation.",
+      "format": [
+        "misp"
+      ],
+      "name": "manages"
+    },
+    {
+      "description": "The source models the target's structure or relationships, such as network links or access permissions.",
+      "format": [
+        "misp"
+      ],
+      "name": "maps"
+    },
+    {
+      "description": "The source could read or interact with the target. The link does not establish that access occurred.",
+      "format": [
+        "misp"
+      ],
+      "name": "may-access"
+    },
+    {
+      "description": "The target may be present within the source. Its presence has not been confirmed.",
+      "format": [
+        "misp"
+      ],
+      "name": "may-contain"
+    },
+    {
+      "description": "The source changes the content, properties or state of the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "modifies"
+    },
+    {
+      "description": "The source makes the target's content or location harder to interpret or predict.",
+      "format": [
+        "misp"
+      ],
+      "name": "obfuscates"
+    },
+    {
+      "description": "The source places the target in isolation to prevent normal use or execution pending review.",
+      "format": [
+        "misp"
+      ],
+      "name": "quarantines"
+    },
+    {
+      "description": "The source retrieves information from the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "reads"
+    },
+    {
+      "description": "The source produces a fresh instance of the target, for example by rotating a credential.",
+      "format": [
+        "misp"
+      ],
+      "name": "regenerates"
+    },
+    {
+      "description": "The source returns the target to a previous or known working state.",
+      "format": [
+        "misp"
+      ],
+      "name": "restores"
+    },
+    {
+      "description": "The source narrows the set of actions or access rights permitted on the target.",
+      "format": [
+        "misp"
+      ],
+      "name": "restricts"
+    },
+    {
+      "description": "The source increases the effectiveness of the target protection, for example by making credentials harder to guess.",
+      "format": [
+        "misp"
+      ],
+      "name": "strengthens"
+    },
+    {
+      "description": "The source temporarily halts the target process or activity so it can resume later.",
+      "format": [
+        "misp"
+      ],
+      "name": "suspends"
+    },
+    {
+      "description": "The source brings the target software, configuration or data to a newer version.",
+      "format": [
+        "misp"
+      ],
+      "name": "updates"
+    },
+    {
+      "description": "The source limits how many times the target can be used, for example by making a credential valid for a single authentication.",
+      "format": [
+        "misp"
+      ],
+      "name": "use-limits"
+    },
+    {
+      "description": "The source checks the integrity or authenticity of the target against a trusted reference, such as a signed firmware digest.",
+      "format": [
+        "misp"
+      ],
+      "name": "verifies"
     }
   ],
-  "version": 60
+  "version": 61
 }

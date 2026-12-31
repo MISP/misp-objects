@@ -195,6 +195,23 @@ class RelationshipValidationTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertNotIn("opposite", relationships[name])
 
+    def test_galaxy_relationships(self):
+        roles = {item["name"]: item for item in CATALOGUE["values"]}
+        self.assertEqual(roles["mitigates"]["opposite"], "mitigated-by")
+        self.assertEqual(roles["mitigated-by"]["opposite"], "mitigates")
+        # Exact Galaxy identifiers added in version 61, including case and hyphens.
+        for name in (
+            "TOE", "analyzes", "authenticates", "composed-of", "configures",
+            "deletes", "encrypts", "erases", "evaluates", "filters", "hardens",
+            "inventories", "involves", "is-instance-of", "isolates", "limits",
+            "manages", "maps", "may-access", "may-contain", "mitigated-by",
+            "modifies", "obfuscates", "quarantines", "reads", "regenerates",
+            "restores", "restricts", "revoked-by", "similar-to", "strengthens",
+            "subtechnique-of", "suspends", "updates", "use-limits", "verifies",
+        ):
+            with self.subTest(name=name):
+                self.assertIn("misp", roles[name]["format"])
+
     def test_publication_roles_are_directed(self):
         relationships = {item["name"]: item for item in CATALOGUE["values"]}
         for name in ("illustrated-by", "lists-declaration", "has-index-entry"):
