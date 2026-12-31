@@ -1,7 +1,7 @@
 {
   "attributes": {
     "alteration": {
-      "description": "",
+      "description": "Type of alteration (destruction or modification) and its extent.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "sane_default": [
@@ -123,5 +123,5 @@
     "alteration"
   ],
   "uuid": "604830f2-8035-4454-aa32-7f6eee1f04c6",
-  "version": 1
+  "version": 2
 }

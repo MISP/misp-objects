@@ -1,7 +1,7 @@
 {
   "attributes": {
     "comments": {
-      "description": "Full name assigned to the user profile.",
+      "description": "Comments assigned to the user profile.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -64,5 +64,5 @@
     "login-count"
   ],
   "uuid": "112efd9a-2137-4198-92ed-7c91043e2cd4",
-  "version": 1
+  "version": 2
 }

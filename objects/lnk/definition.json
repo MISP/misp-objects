@@ -1,12 +1,12 @@
 {
   "attributes": {
     "birth-droid-file-identifier": {
-      "description": "Birth droid volume identifier (UUIDv1 where MAC can be extracted)",
+      "description": "Birth droid file identifier (UUIDv1 where MAC can be extracted)",
       "misp-attribute": "text",
       "ui-priority": 0
     },
     "birth-droid-volume-identifier": {
-      "description": "Droid volume identifier",
+      "description": "Birth droid volume identifier",
       "misp-attribute": "text",
       "ui-priority": 0
     },
@@ -287,5 +287,5 @@
     "sha512/256"
   ],
   "uuid": "ad13533e-1853-4da0-a111-33a7ce7e6c09",
-  "version": 2
+  "version": 3
 }

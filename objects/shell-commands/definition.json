@@ -32,7 +32,7 @@
       "ui-priority": 10
     },
     "shell-command": {
-      "description": "",
+      "description": "Shell command executed.",
       "misp-attribute": "text",
       "multiple": true,
       "ui-priority": 0
@@ -58,5 +58,5 @@
     "shell-command"
   ],
   "uuid": "fee65efa-eb64-4516-8611-1db76c589f79",
-  "version": 2
+  "version": 3
 }

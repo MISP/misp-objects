@@ -104,7 +104,7 @@
         "Network activity",
         "External analysis"
       ],
-      "description": "destination IP address",
+      "description": "IP range the address belongs to",
       "misp-attribute": "ip-src",
       "ui-priority": 1
     },
@@ -112,7 +112,7 @@
       "categories": [
         "Other"
       ],
-      "description": "destination IP address",
+      "description": "Score of the IP range the address belongs to",
       "disable_correlation": true,
       "misp-attribute": "float",
       "ui-priority": 1
@@ -177,5 +177,5 @@
     "ip"
   ],
   "uuid": "0f0a6def-a351-4d3b-9868-d732f6f4666f",
-  "version": 6
+  "version": 7
 }

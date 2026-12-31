@@ -7,7 +7,7 @@
       "ui-priority": 0
     },
     "last-seen": {
-      "description": "First time that the linked object or attribute has been seen.",
+      "description": "Last time that the linked object or attribute has been seen.",
       "disable_correlation": true,
       "misp-attribute": "datetime",
       "ui-priority": 0
@@ -41,5 +41,5 @@
     "last-seen"
   ],
   "uuid": "c8c91e23-4221-4533-8bf7-64e12b05f265",
-  "version": 1
+  "version": 2
 }

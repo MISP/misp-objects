@@ -9,7 +9,7 @@
       "ui-priority": 0
     },
     "ddos-tool": {
-      "description": "",
+      "description": "Name of the tool used for the DDoS attack",
       "disable_correlation": true,
       "misp-attribute": "text",
       "sane_default": [
@@ -117,5 +117,5 @@
     "ddos-tool"
   ],
   "uuid": "e56d7f93-258e-4ba5-bd8a-463acd6d98c4",
-  "version": 3
+  "version": 4
 }

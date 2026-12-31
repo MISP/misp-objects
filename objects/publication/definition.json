@@ -89,7 +89,7 @@
       "ui-priority": 0
     },
     "title": {
-      "description": "Content of the publication.",
+      "description": "Title of the publication.",
       "misp-attribute": "text",
       "ui-priority": 0
     },
@@ -128,5 +128,5 @@
     "ISBN"
   ],
   "uuid": "8a86b056-7f2c-4c1b-b04e-a6bac4443068",
-  "version": 2
+  "version": 3
 }

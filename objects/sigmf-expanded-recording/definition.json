@@ -25,7 +25,7 @@
       "ui-priority": 0
     },
     "datatype": {
-      "description": "",
+      "description": "The SigMF Dataset format of the stored samples in the Dataset file.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -143,5 +143,5 @@
   "meta-category": "misc",
   "name": "sigmf-expanded-recording",
   "uuid": "f1c2c4e1-d3bf-46b1-b34d-f5e9544a4795",
-  "version": 1
+  "version": 2
 }
