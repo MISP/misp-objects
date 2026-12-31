@@ -132,6 +132,37 @@ The payment roles identify a service arrangement. They say nothing about
 the payer, payee or outcome of an individual transaction. Keep `processed-by`
 for processing by a program and `served-by` for a general service provider.
 
+## MISP Galaxy relationships
+
+Version 61 adds 36 relationships used in the
+[MISP Galaxy cluster data](https://github.com/MISP/misp-galaxy/tree/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters).
+Match names exactly, including the uppercase `TOE` used by SCOR.
+`threat → mitigated-by → countermeasure` is the reverse of
+`countermeasure → mitigates → threat`.
+
+Check the endpoints when converting a Galaxy link to an object reference.
+The [D3FEND generator](https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/tools/gen_mitre_d3fend.py#L196-L218)
+links a defensive technique to an offensive technique using the verb for
+an intermediate digital artifact. For example, `encrypts` describes what
+Disk Encryption does to data on disk. The linked offensive technique
+identifies where that data is relevant.
+
+- In D3FEND, `terminates` can mean stopping a process and `validates` can
+  describe checking an artifact. In object references, `terminates` identifies
+  a route endpoint and `validates` links a validation result to the item checked.
+- The [DORRA ransomware entry](https://github.com/MISP/misp-galaxy/blob/9224a59c126ae51db5fa80bc28b8c4f46d813d85/clusters/ransomware.json#L51990-L51998)
+  uses `DORRA → derived-from → Makop`. Reverse these endpoints for the
+  catalogue's STIX direction, `Makop → derived-from → DORRA`.
+
+To list missing names with both repositories checked out side by side,
+run this from the misp-objects root. An empty array indicates full coverage.
+
+```bash
+jq -n '[input.values[].name] as $known |
+  ([inputs.values[].related[]?.type] | unique) - $known' \
+  relationships/definition.json ../misp-galaxy/clusters/*.json
+```
+
 ## Validation
 
 From the repository root, run:
