@@ -103,13 +103,13 @@
       "ui-priority": 1
     },
     "sha512/224": {
-      "description": "Secure Hash Algorithm 2 (224 bits)",
+      "description": "Secure Hash Algorithm 2 (SHA-512 truncated to 224 bits)",
       "misp-attribute": "sha512/224",
       "recommended": false,
       "ui-priority": 0
     },
     "sha512/256": {
-      "description": "Secure Hash Algorithm 2 (256 bits)",
+      "description": "Secure Hash Algorithm 2 (SHA-512 truncated to 256 bits)",
       "misp-attribute": "sha512/256",
       "recommended": false,
       "ui-priority": 0
@@ -184,5 +184,5 @@
     "url"
   ],
   "uuid": "501bf5cf-28e0-4a5a-8056-e811c6447cfa",
-  "version": 2
+  "version": 3
 }
