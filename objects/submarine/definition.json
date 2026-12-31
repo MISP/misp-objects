@@ -107,7 +107,7 @@
       "ui-priority": 1
     },
     "speed_submerged": {
-      "description": "Surfaced top speed in knots",
+      "description": "Submerged top speed in knots",
       "misp-attribute": "float",
       "ui-priority": 1
     },
@@ -145,5 +145,5 @@
     "type"
   ],
   "uuid": "c8e0c039-0ada-486a-b446-2686709e1e28",
-  "version": 1
+  "version": 2
 }

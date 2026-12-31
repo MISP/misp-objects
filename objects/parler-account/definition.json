@@ -41,7 +41,7 @@
       "ui-priority": 1
     },
     "cover-photo": {
-      "description": "Comment controversy.",
+      "description": "A screenshot or exported cover photo of the account.",
       "misp-attribute": "attachment",
       "ui-priority": 1
     },
@@ -92,7 +92,7 @@
       "ui-priority": 1
     },
     "profile-photo": {
-      "description": "Comment controversy.",
+      "description": "A screenshot or exported profile photo of the account.",
       "misp-attribute": "attachment",
       "ui-priority": 1
     },
@@ -131,5 +131,5 @@
     "attachment"
   ],
   "uuid": "8d5ba58e-cac3-46a6-9d1f-cf236f7e95c9",
-  "version": 2
+  "version": 3
 }

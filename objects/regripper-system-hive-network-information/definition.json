@@ -49,7 +49,7 @@
       "ui-priority": 0
     },
     "interface-IPcheckingEnabled": {
-      "description": "",
+      "description": "Value of the IPCheckingEnabled registry entry of the interface.",
       "disable_correlation": true,
       "misp-attribute": "boolean",
       "sane_default": [
@@ -59,7 +59,7 @@
       "ui-priority": 0
     },
     "interface-MediaSubType": {
-      "description": "",
+      "description": "Value of the MediaSubType registry entry of the interface.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -106,5 +106,5 @@
     "network-key"
   ],
   "uuid": "a5a3ba3a-ba2e-42a4-be45-b36809ae56f0",
-  "version": 2
+  "version": 3
 }

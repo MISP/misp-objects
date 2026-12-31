@@ -247,7 +247,7 @@
       "ui-priority": 0
     },
     "MapUssdCoding": {
-      "description": "MAP USSD Content.",
+      "description": "MAP USSD Coding (data coding scheme of the USSD content).",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -305,7 +305,7 @@
       "ui-priority": 0
     },
     "SccpCdSSN": {
-      "description": "Signaling Connection Control Part (SCCP) - Decimal value between 0-255.",
+      "description": "Signaling Connection Control Part (SCCP) CdSSN - Decimal value between 0-255.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -343,7 +343,7 @@
       "ui-priority": 0
     },
     "SccpCgSSN": {
-      "description": "Signaling Connection Control Part (SCCP) - Decimal value between 0-255.",
+      "description": "Signaling Connection Control Part (SCCP) CgSSN - Decimal value between 0-255.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 0
@@ -369,5 +369,5 @@
     "text"
   ],
   "uuid": "f3493d8b-a7ab-48d0-a775-046c4d64d782",
-  "version": 5
+  "version": 6
 }
