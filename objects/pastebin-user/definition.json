@@ -1,0 +1,80 @@
+{
+  "attributes": {
+    "account-created": {
+      "description": "Date the account was created or first seen.",
+      "misp-attribute": "datetime",
+      "ui-priority": 0
+    },
+    "account-id": {
+      "description": "Pastebin user id, when exposed by the page or an export.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "archive": {
+      "description": "Archive of the account page (Internet Archive, Archive.is, etc).",
+      "misp-attribute": "link",
+      "ui-priority": 0
+    },
+    "avatar_url": {
+      "description": "Avatar URL of the user profile.",
+      "misp-attribute": "link",
+      "ui-priority": 0
+    },
+    "bio": {
+      "description": "About / biography text of the user profile.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "link": {
+      "description": "Original link to the Pastebin account.",
+      "misp-attribute": "link",
+      "ui-priority": 1
+    },
+    "location": {
+      "description": "Location given by the user.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "paste": {
+      "description": "Paste published by the user; prefer a paste object when its content is captured.",
+      "misp-attribute": "text",
+      "multiple": true,
+      "ui-priority": 0
+    },
+    "profile-image": {
+      "description": "Profile image of the Pastebin user.",
+      "misp-attribute": "attachment",
+      "ui-priority": 0
+    },
+    "text": {
+      "description": "A description of the account or the raw profile text.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "user-fullname": {
+      "description": "Display name shown on the profile, if it differs from the username.",
+      "misp-attribute": "text",
+      "ui-priority": 0
+    },
+    "username": {
+      "description": "Pastebin username (the path component of https://pastebin.com/u/<username>).",
+      "misp-attribute": "text",
+      "ui-priority": 99
+    },
+    "website": {
+      "description": "Website given by the user.",
+      "misp-attribute": "url",
+      "ui-priority": 0
+    }
+  },
+  "description": "Pastebin user account.",
+  "meta-category": "misc",
+  "name": "pastebin-user",
+  "requiredOneOf": [
+    "username",
+    "link",
+    "account-id"
+  ],
+  "uuid": "04bd8b87-d36d-4c42-9440-0577dc7f6889",
+  "version": 1
+}
