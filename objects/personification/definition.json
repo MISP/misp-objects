@@ -13,8 +13,8 @@
       "values_list": [
         "Beardless",
         "Stubble Short",
-        "Stuble Medium",
-        "Stuble Long",
+        "Stubble Medium",
+        "Stubble Long",
         "Full Beard",
         "French Fork",
         "Ducktail",
@@ -232,5 +232,5 @@
     "age-range"
   ],
   "uuid": "102a8696-420b-486d-806d-70a34d2f4e54",
-  "version": 2
+  "version": 3
 }

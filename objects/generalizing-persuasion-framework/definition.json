@@ -28,7 +28,7 @@
         "CEO/Executive",
         "Community Leader",
         "Teacher/Professor",
-        "Coache/Mentor",
+        "Coach/Mentor",
         "Expert in a specific field",
         "Celebrity",
         "Athlete",
@@ -147,5 +147,5 @@
   "meta-category": "misc",
   "name": "generalizing-persuasion-framework",
   "uuid": "dc6cdc5f-17d7-4d7b-95fe-86478990c910",
-  "version": 1
+  "version": 2
 }

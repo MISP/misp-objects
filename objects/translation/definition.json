@@ -93,7 +93,7 @@
         "Taʽizzi-Adeni Arabic",
         "Uyghur",
         "Min Dong Chinese (language family)",
-        "Sylheti "
+        "Sylheti"
       ],
       "ui-priority": 1
     },
@@ -200,7 +200,7 @@
         "Taʽizzi-Adeni Arabic",
         "Uyghur",
         "Min Dong Chinese (language family)",
-        "Sylheti "
+        "Sylheti"
       ],
       "ui-priority": 1
     },
@@ -240,5 +240,5 @@
     "translation-type"
   ],
   "uuid": "a43b54fa-dac9-11e9-9b0d-97296aceae1a",
-  "version": 2
+  "version": 3
 }

@@ -60,7 +60,7 @@
         "government-public-services",
         "government-regional",
         "healthcare",
-        "hospitality-leasure",
+        "hospitality-leisure",
         "infrastructure",
         "infrastructure dams",
         "infrastructure nuclear",
@@ -86,5 +86,5 @@
     "name"
   ],
   "uuid": "ae85b960-b507-4de2-a32c-9cfb8f25f990",
-  "version": 1
+  "version": 2
 }

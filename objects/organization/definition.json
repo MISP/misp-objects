@@ -77,7 +77,7 @@
       "values_list": [
         "Suspect",
         "Victim",
-        "Defendent",
+        "Defendant",
         "Accused",
         "Culprit",
         "Accomplice",
@@ -113,7 +113,7 @@
         "government-public-services",
         "government-regional",
         "healthcare",
-        "hospitality-leasure",
+        "hospitality-leisure",
         "infrastructure",
         "infrastructure dams",
         "infrastructure nuclear",
@@ -146,5 +146,5 @@
     "alias"
   ],
   "uuid": "f750e12b-127a-432c-b022-b3f9153c4e2a",
-  "version": 9
+  "version": 10
 }

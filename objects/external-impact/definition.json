@@ -46,7 +46,7 @@
         "economic",
         "emergency-services",
         "foreign-relations",
-        "national-secuirty",
+        "national-security",
         "public-confidence",
         "public-health",
         "public-safety"
@@ -93,5 +93,5 @@
     "impact_type"
   ],
   "uuid": "4ac36991-9333-4ada-8e17-bcbeb988160a",
-  "version": 1
+  "version": 2
 }
