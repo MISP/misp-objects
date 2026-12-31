@@ -4,7 +4,7 @@
       "categories": [
         "Network activity"
       ],
-      "description": "Domain/hostname hijacked by the the rogue DNS",
+      "description": "Domain/hostname hijacked by the rogue DNS",
       "misp-attribute": "hostname",
       "ui-priority": 1
     },
@@ -42,5 +42,5 @@
     "rogue-dns"
   ],
   "uuid": "b7e7859b-6872-4fd2-ac49-f66ccb904505",
-  "version": 1
+  "version": 2
 }

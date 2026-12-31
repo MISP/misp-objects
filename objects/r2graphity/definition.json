@@ -127,7 +127,7 @@
       "ui-priority": 0
     },
     "unknown-references": {
-      "description": "Amount of API calls not ending in a function (Radare2 bug, probalby)",
+      "description": "Amount of API calls not ending in a function (Radare2 bug, probably)",
       "disable_correlation": true,
       "misp-attribute": "counter",
       "ui-priority": 0
@@ -140,5 +140,5 @@
     "r2-commit-version"
   ],
   "uuid": "b6abe0e0-52ea-4424-ba42-761c2e027b76",
-  "version": 2
+  "version": 3
 }

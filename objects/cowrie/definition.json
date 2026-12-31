@@ -56,7 +56,7 @@
       "ui-priority": 1
     },
     "macCS": {
-      "description": "SSH MAC supported in the sesssion",
+      "description": "SSH MAC supported in the session",
       "disable_correlation": true,
       "misp-attribute": "text",
       "multiple": true,
@@ -127,5 +127,5 @@
     "session"
   ],
   "uuid": "ae085d32-6534-4d52-b3eb-063fccb753e7",
-  "version": 3
+  "version": 4
 }

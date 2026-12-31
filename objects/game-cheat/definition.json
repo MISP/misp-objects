@@ -80,7 +80,7 @@
       ]
     },
     "implementation-details": {
-      "description": "Additionnal informations about the implementation of the cheatware. (e.g. Requires to swap a dll file.)",
+      "description": "Additional information about the implementation of the cheatware. (e.g. Requires to swap a dll file.)",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 3
@@ -113,5 +113,5 @@
     "cheat-type"
   ],
   "uuid": "ab31f87b-f8ac-4dfc-b610-359302b4e86b",
-  "version": 9
+  "version": 10
 }

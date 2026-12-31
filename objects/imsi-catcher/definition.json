@@ -76,7 +76,7 @@
       "ui-priority": 0
     }
   },
-  "description": "IMSI Catcher entry object based on the open source IMSI cather",
+  "description": "IMSI Catcher entry object based on the open source IMSI catcher",
   "meta-category": "misc",
   "name": "imsi-catcher",
   "requiredOneOf": [
@@ -85,5 +85,5 @@
     "imsi"
   ],
   "uuid": "a64f21b1-2f1b-4298-8243-c45db2c4aa7c",
-  "version": 1
+  "version": 2
 }

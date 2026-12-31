@@ -41,7 +41,7 @@
       "ui-priority": 0
     },
     "certificate-organization-state": {
-      "description": "Certificate state or provincy name",
+      "description": "Certificate state or province name",
       "misp-attribute": "text",
       "ui-priority": 0
     },
@@ -215,5 +215,5 @@
     "url"
   ],
   "uuid": "f0f9e287-8067-49a4-b0f8-7a0fed8d4e43",
-  "version": 6
+  "version": 7
 }

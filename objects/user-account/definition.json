@@ -41,7 +41,7 @@
       "ui-priority": 1
     },
     "disabled": {
-      "description": "Specifies if the account is desabled.",
+      "description": "Specifies if the account is disabled.",
       "disable_correlation": true,
       "misp-attribute": "boolean",
       "sane_default": [
@@ -166,5 +166,5 @@
     "user-id"
   ],
   "uuid": "49606b06-22f0-4ac8-8eee-2f12ad46f3d3",
-  "version": 6
+  "version": 7
 }

@@ -71,7 +71,7 @@
       "ui-priority": 0
     },
     "traceability_impact": {
-      "description": "Impact on a system or organization's ability to perform audits or provvide non-repudiation.",
+      "description": "Impact on a system or organization's ability to perform audits or provide non-repudiation.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "sane_default": [
@@ -89,5 +89,5 @@
     "traceability_impact"
   ],
   "uuid": "1dd26500-6246-4750-ad47-94ae4e200d8f",
-  "version": 1
+  "version": 2
 }

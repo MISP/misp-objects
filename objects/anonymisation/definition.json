@@ -175,7 +175,7 @@
       "ui-priority": 1
     },
     "regexp": {
-      "description": "Regular expression to perfom the anonymisation (reversible or not)",
+      "description": "Regular expression to perform the anonymisation (reversible or not)",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 10
@@ -194,5 +194,5 @@
     "iv"
   ],
   "uuid": "5867cffe-60ff-44f6-b097-e5f36b5de0ac",
-  "version": 2
+  "version": 3
 }

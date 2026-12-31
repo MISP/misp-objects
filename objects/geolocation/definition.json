@@ -73,7 +73,7 @@
       "ui-priority": 1
     },
     "spacial-reference": {
-      "description": "Default spacial or projection refence for this object.",
+      "description": "Default spatial or projection reference for this object.",
       "disable_correlation": true,
       "misp-attribute": "text",
       "ui-priority": 1,
@@ -107,5 +107,5 @@
     "epsg"
   ],
   "uuid": "cd6f2238-ba55-4888-82c4-104e6e1acf21",
-  "version": 9
+  "version": 10
 }
